@@ -1,0 +1,3 @@
+.venv-mineru/
+.uv-cache/
+data/mineru_output/

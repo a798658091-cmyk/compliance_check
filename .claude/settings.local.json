@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"D:\\\\python\\\\python.exe\" -c \"import chromadb; print\\('ChromaDB:', chromadb.__version__\\)\" 2>&1)",
+      "PowerShell(& \"D:\\\\python\\\\python.exe\" -c \"import chromadb.utils.embedding_functions; print\\('OK'\\)\" 2>&1)",
+      "PowerShell(& \"D:\\\\python\\\\python.exe\" -m pip install jieba rank_bm25 2>&1)",
+      "PowerShell(& \"D:\\\\python\\\\python.exe\" -m pip install jieba rank_bm25 --no-cache-dir 2>&1)",
+      "PowerShell(& \"D:\\\\python\\\\python.exe\" -c \"import jieba; print\\('jieba OK'\\)\" 2>&1)",
+      "PowerShell(& \"D:\\\\python\\\\python.exe\" -c \"from rank_bm25 import BM25Okapi; print\\('rank_bm25 OK'\\)\" 2>&1)"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "eval_version": "1.0",
+  "generated_at": "2026-07-30T15:52:31+08:00",
+  "gold_file": "D:\\c++项目\\compliance_check\\backend\\eval\\labeled_cases\\contracts_gold.json",
+  "report_evaluations": [],
+  "missing_reports": [
+    "loan-agreement-template-zh.pdf"
+  ],
+  "parser_evaluations": [
+    {
+      "doc_id": "loan_template",
+      "file_name": "loan-agreement-template-zh.pdf",
+      "passed": true,
+      "observed": {
+        "page_count": 6,
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "region_count": 67,
+        "article_count": 12,
+        "clause_count": 29,
+        "valid_bbox_ratio": 1.0
+      },
+      "checks": {
+        "page_count": true,
+        "region_count": true,
+        "article_count": true,
+        "clause_count": true,
+        "valid_bbox_ratio": true
+      }
+    }
+  ]
+}

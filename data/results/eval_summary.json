@@ -1,0 +1,297 @@
+{
+  "eval_version": "1.0",
+  "generated_at": "2026-07-30T17:11:26+08:00",
+  "gold_file": "D:\\c++项目\\compliance_check\\backend\\eval\\labeled_cases\\contracts_gold.json",
+  "report_evaluations": [
+    {
+      "doc_id": "lease_template",
+      "file_name": "《租赁合同》（格式合同）.pdf",
+      "report_generated_at": "2026-07-30T16:12:49+08:00",
+      "metrics": {
+        "case_count": 18,
+        "predicted_review_point_count": 33,
+        "matched_case_count": 18,
+        "reference_point_recall": 1.0,
+        "risk_agent_status_accuracy": 0.6111,
+        "risk_agent_relaxed_status_accuracy": 0.7222,
+        "risk_agent_status_macro_f1": 0.6206,
+        "risk_agent_status_per_class": {
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "support": 0
+          },
+          "NO_RISK": {
+            "precision": 0.4286,
+            "recall": 0.75,
+            "f1": 0.5455,
+            "support": 4
+          },
+          "RISK_FOUND": {
+            "precision": 0.8889,
+            "recall": 0.5714,
+            "f1": 0.6957,
+            "support": 14
+          }
+        },
+        "final_status_accuracy": 0.6667,
+        "final_relaxed_status_accuracy": 0.7778,
+        "final_status_macro_f1": 0.625,
+        "final_status_per_class": {
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0
+          },
+          "NO_RISK": {
+            "precision": 0.375,
+            "recall": 0.75,
+            "f1": 0.5,
+            "support": 4
+          },
+          "RISK_FOUND": {
+            "precision": 0.9,
+            "recall": 0.6429,
+            "f1": 0.75,
+            "support": 14
+          }
+        },
+        "reviewer_accuracy_delta": 0.0556,
+        "reviewer_status_changed_count": 2,
+        "reviewer_improved_count": 1,
+        "reviewer_worsened_count": 0
+      },
+      "rag_metrics": {
+        "reference_query_count": 17,
+        "available_query_count": 17,
+        "retrieval_data_coverage": 1.0,
+        "mrr": 0.7592,
+        "hit_rate_at_1": 0.7059,
+        "macro_recall_at_1": 0.2976,
+        "hit_rate_at_3": 0.7647,
+        "macro_recall_at_3": 0.5301,
+        "hit_rate_at_5": 0.8235,
+        "macro_recall_at_5": 0.5679,
+        "hit_rate_at_10": 0.8235,
+        "macro_recall_at_10": 0.5959,
+        "precision_note": "参考法条不是对所有相关法条的穷尽相关性标注，因此不计算 Precision@K；Hit@K、Recall@K 和 MRR 可稳定比较版本。"
+      },
+      "risk_agent_confusion_matrix": {
+        "NO_RISK": {
+          "NO_RISK": 3,
+          "RISK_FOUND": 1
+        },
+        "RISK_FOUND": {
+          "INSUFFICIENT_EVIDENCE": 2,
+          "NO_RISK": 4,
+          "RISK_FOUND": 8
+        }
+      },
+      "final_confusion_matrix": {
+        "NO_RISK": {
+          "NO_RISK": 3,
+          "RISK_FOUND": 1
+        },
+        "RISK_FOUND": {
+          "NO_RISK": 5,
+          "RISK_FOUND": 9
+        }
+      },
+      "report_file": "D:\\c++项目\\compliance_check\\data\\results\\《租赁合同》（格式合同）_合规审查结果.json"
+    },
+    {
+      "doc_id": "loan_template",
+      "file_name": "loan-agreement-template-zh.pdf",
+      "report_generated_at": "2026-07-30T16:20:35+08:00",
+      "metrics": {
+        "case_count": 9,
+        "predicted_review_point_count": 25,
+        "matched_case_count": 9,
+        "reference_point_recall": 1.0,
+        "risk_agent_status_accuracy": 0.7778,
+        "risk_agent_relaxed_status_accuracy": 0.8889,
+        "risk_agent_status_macro_f1": 0.8286,
+        "risk_agent_status_per_class": {
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "support": 0
+          },
+          "NO_RISK": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "support": 5
+          },
+          "RISK_FOUND": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571,
+            "support": 4
+          }
+        },
+        "final_status_accuracy": 0.8889,
+        "final_relaxed_status_accuracy": 1.0,
+        "final_status_macro_f1": 0.8831,
+        "final_status_per_class": {
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0
+          },
+          "NO_RISK": {
+            "precision": 0.8333,
+            "recall": 1.0,
+            "f1": 0.9091,
+            "support": 5
+          },
+          "RISK_FOUND": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571,
+            "support": 4
+          }
+        },
+        "reviewer_accuracy_delta": 0.1111,
+        "reviewer_status_changed_count": 1,
+        "reviewer_improved_count": 1,
+        "reviewer_worsened_count": 0
+      },
+      "rag_metrics": {
+        "reference_query_count": 8,
+        "available_query_count": 8,
+        "retrieval_data_coverage": 1.0,
+        "mrr": 0.5482,
+        "hit_rate_at_1": 0.25,
+        "macro_recall_at_1": 0.25,
+        "hit_rate_at_3": 0.875,
+        "macro_recall_at_3": 0.75,
+        "hit_rate_at_5": 0.875,
+        "macro_recall_at_5": 0.75,
+        "hit_rate_at_10": 0.875,
+        "macro_recall_at_10": 0.8125,
+        "precision_note": "参考法条不是对所有相关法条的穷尽相关性标注，因此不计算 Precision@K；Hit@K、Recall@K 和 MRR 可稳定比较版本。"
+      },
+      "risk_agent_confusion_matrix": {
+        "NO_RISK": {
+          "NO_RISK": 4,
+          "INSUFFICIENT_EVIDENCE": 1
+        },
+        "RISK_FOUND": {
+          "RISK_FOUND": 3,
+          "NO_RISK": 1
+        }
+      },
+      "final_confusion_matrix": {
+        "NO_RISK": {
+          "NO_RISK": 5
+        },
+        "RISK_FOUND": {
+          "RISK_FOUND": 3,
+          "NO_RISK": 1
+        }
+      },
+      "report_file": "D:\\c++项目\\compliance_check\\data\\results\\loan-agreement-template-zh_合规审查结果.json"
+    },
+    {
+      "doc_id": "entrust_template",
+      "file_name": "委托合同.pdf",
+      "report_generated_at": "2026-07-30T16:28:45+08:00",
+      "metrics": {
+        "case_count": 8,
+        "predicted_review_point_count": 26,
+        "matched_case_count": 8,
+        "reference_point_recall": 1.0,
+        "risk_agent_status_accuracy": 0.875,
+        "risk_agent_relaxed_status_accuracy": 0.875,
+        "risk_agent_status_macro_f1": 0.7949,
+        "risk_agent_status_per_class": {
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "support": 1
+          },
+          "NO_RISK": {
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231,
+            "support": 7
+          },
+          "RISK_FOUND": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0
+          }
+        },
+        "final_status_accuracy": 0.875,
+        "final_relaxed_status_accuracy": 1.0,
+        "final_status_macro_f1": 0.4667,
+        "final_status_per_class": {
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          "NO_RISK": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1": 0.9333,
+            "support": 7
+          },
+          "RISK_FOUND": {
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "support": 0
+          }
+        },
+        "reviewer_accuracy_delta": 0.0,
+        "reviewer_status_changed_count": 2,
+        "reviewer_improved_count": 1,
+        "reviewer_worsened_count": 1
+      },
+      "rag_metrics": {
+        "reference_query_count": 6,
+        "available_query_count": 6,
+        "retrieval_data_coverage": 1.0,
+        "mrr": 0.6361,
+        "hit_rate_at_1": 0.5,
+        "macro_recall_at_1": 0.2778,
+        "hit_rate_at_3": 0.6667,
+        "macro_recall_at_3": 0.3333,
+        "hit_rate_at_5": 0.8333,
+        "macro_recall_at_5": 0.4722,
+        "hit_rate_at_10": 0.8333,
+        "macro_recall_at_10": 0.6389,
+        "precision_note": "参考法条不是对所有相关法条的穷尽相关性标注，因此不计算 Precision@K；Hit@K、Recall@K 和 MRR 可稳定比较版本。"
+      },
+      "risk_agent_confusion_matrix": {
+        "INSUFFICIENT_EVIDENCE": {
+          "INSUFFICIENT_EVIDENCE": 1
+        },
+        "NO_RISK": {
+          "NO_RISK": 6,
+          "INSUFFICIENT_EVIDENCE": 1
+        }
+      },
+      "final_confusion_matrix": {
+        "INSUFFICIENT_EVIDENCE": {
+          "NO_RISK": 1
+        },
+        "NO_RISK": {
+          "NO_RISK": 7
+        }
+      },
+      "report_file": "D:\\c++项目\\compliance_check\\data\\results\\委托合同_合规审查结果.json"
+    }
+  ],
+  "missing_reports": [],
+  "parser_evaluations": []
+}

@@ -1,0 +1,2939 @@
+{
+  "source_file": "D:\\c++项目\\compliance_check\\data\\test_docs\\《租赁合同》（格式合同）.pdf",
+  "summary": {
+    "region_count": 66,
+    "clause_count": 31,
+    "review_point_count": 35,
+    "retrieval_result_count": 35,
+    "risk_result_count": 35,
+    "review_result_count": 16,
+    "review_skipped_count": 19,
+    "risk_statuses": {
+      "INSUFFICIENT_EVIDENCE": 9,
+      "NO_RISK": 13,
+      "RISK_FOUND": 13
+    },
+    "final_statuses": {
+      "RISK_FOUND": 15,
+      "INSUFFICIENT_EVIDENCE": 6,
+      "NO_RISK": 14
+    },
+    "review_verdicts": {
+      "RESOLVED_BY_FALLBACK": 1,
+      "AFFIRMED": 13,
+      "RESOLVED_BY_EXTERNAL_SEARCH": 2
+    },
+    "requires_external_search": 6,
+    "external_search_attempted": 8
+  },
+  "timing_seconds": {
+    "doc_parser": 0.279,
+    "dispatcher": 0.0,
+    "decomposer": 17.962,
+    "retriever": 128.184,
+    "risk_agent": 160.243,
+    "reviewer_agent": 100.167,
+    "total": 406.836
+  },
+  "results": [
+    {
+      "clause": {
+        "clause_id": "clause_0002",
+        "text": "《租赁合同》（格式合同） | 第一条 一般条款 | 第1款 | 甲方将位于 (以下简称\n“租赁房屋”）出租给乙方从事合法的相关经营活动。经双方确认，在本\n租赁合同签订时，房屋均以现状勘查为准。",
+        "article_no": "第一条",
+        "article_title": "一般条款",
+        "clause_no": "第1款",
+        "raw_content": "甲方将位于 (以下简称\n“租赁房屋”）出租给乙方从事合法的相关经营活动。经双方确认，在本\n租赁合同签订时，房屋均以现状勘查为准。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第一条",
+          "article_title": "一般条款",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 7,
+          "clause_index": 1
+        }
+      },
+      "review_point": {
+        "point": "房屋以现状勘查为准，未明确现状具体内容",
+        "source_clause_id": "clause_0002",
+        "legal_query": "租赁合同中以现状交付但未明确现状内容是否构成瑕疵担保责任",
+        "query_variants": [
+          "房屋现状交付 瑕疵担保",
+          "租赁物现状 风险承担"
+        ],
+        "concept_tag": "瑕疵担保"
+      },
+      "risk_result": {
+        "clause_id": "clause_0002",
+        "concept_tag": "瑕疵担保",
+        "legal_query": "租赁合同中以现状交付但未明确现状内容是否构成瑕疵担保责任",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "检索到的法条主要涉及融资租赁、买卖合同、赠与合同等特殊合同类型的瑕疵担保规则，未包含普通租赁合同中出租人瑕疵担保责任的直接规定，无法判断“现状交付”未明确内容是否构成瑕疵担保责任。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大检索范围至民法典租赁合同章关于出租人瑕疵担保责任的规定，或由人工复核该条款在租赁关系中的法律效力。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0002",
+        "concept_tag": "瑕疵担保",
+        "legal_query": "租赁合同中以现状交付但未明确现状内容是否构成瑕疵担保责任",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "RESOLVED_BY_FALLBACK",
+        "review_notes": "宽检索列表中的民法典第511条（质量要求不明确时的履行标准）和第582条（违约责任一般规定）能够回答该问题，合同质量约定不明确时出租人仍需承担法定质量担保义务，现状交付未明确内容可能构成瑕疵担保风险。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [
+          "第五百一十一条",
+          "第五百八十二条"
+        ],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "RISK_FOUND",
+        "final_risk": {
+          "level": "MEDIUM",
+          "category": "瑕疵担保责任风险",
+          "summary": "合同约定“现状交付”但未明确现状内容，属于质量要求约定不明确，依据民法典第511条确定质量标准，若交付不符合该标准，则依据第582条承担违约责任，存在瑕疵担保责任风险。"
+        }
+      },
+      "review_required": true,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "MEDIUM",
+        "category": "瑕疵担保责任风险",
+        "summary": "合同约定“现状交付”但未明确现状内容，属于质量要求约定不明确，依据民法典第511条确定质量标准，若交付不符合该标准，则依据第582条承担违约责任，存在瑕疵担保责任风险。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0003",
+        "text": "《租赁合同》（格式合同） | 第一条 一般条款 | 第2款 | 租赁房屋总面积： （该面积以租赁房屋实际面积为准，乙方\n对此无异议）。",
+        "article_no": "第一条",
+        "article_title": "一般条款",
+        "clause_no": "第2款",
+        "raw_content": "租赁房屋总面积： （该面积以租赁房屋实际面积为准，乙方\n对此无异议）。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第一条",
+          "article_title": "一般条款",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 10,
+          "clause_index": 2
+        }
+      },
+      "review_point": {
+        "point": "面积以实际为准，乙方无异议，可能面积差异风险",
+        "source_clause_id": "clause_0003",
+        "legal_query": "租赁合同约定面积以实际为准且承租人放弃异议是否有效",
+        "query_variants": [
+          "租赁面积差异 放弃异议",
+          "按实际面积计租 法律效力"
+        ],
+        "concept_tag": "面积差异"
+      },
+      "risk_result": {
+        "clause_id": "clause_0003",
+        "concept_tag": "面积差异",
+        "legal_query": "租赁合同约定面积以实际为准且承租人放弃异议是否有效",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "现有法条中无关于租赁面积差异异议放弃效力的直接规定，也缺乏格式条款效力审查的具体规则，无法判断该约定是否有效。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大相关法律依据检索范围，或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0003",
+        "concept_tag": "面积差异",
+        "legal_query": "租赁合同约定面积以实际为准且承租人放弃异议是否有效",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "AFFIRMED",
+        "review_notes": "兜底检索未找到直接规范该问题的法条，外部搜索结果中也无法定依据或裁判规则可明确回答该问题，仍缺乏充分证据，维持原状态。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": true,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "http://fgw.gz.gov.cn/rdzt/pfxc/content/post_9658412.html",
+          "http://gongbao.court.gov.cn/Details/3d5280940fb1edf5cab301a4621adb.html",
+          "https://www.gzw.sh.gov.cn/cmsres/b0/b090ad2aa54e48faa42f31b33aa77bfa/19cae0bc2c992fa9edff071ce3878d0e.docx",
+          "https://www.gzcourt.gov.cn/upfile/File/201809/11/10174844.pdf",
+          "https://www.spp.gov.cn/spp/fl/202006/t20200602_463888.shtml"
+        ],
+        "final_status": "INSUFFICIENT_EVIDENCE",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "INSUFFICIENT_EVIDENCE",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0004",
+        "text": "《租赁合同》（格式合同） | 第一条 一般条款 | 第3款 | 租赁房屋用途： （未经甲方书面同意乙方不得将租赁房屋\n用于其他用途）。",
+        "article_no": "第一条",
+        "article_title": "一般条款",
+        "clause_no": "第3款",
+        "raw_content": "租赁房屋用途： （未经甲方书面同意乙方不得将租赁房屋\n用于其他用途）。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第一条",
+          "article_title": "一般条款",
+          "clause_no": "第3款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 12,
+          "clause_index": 3
+        }
+      },
+      "review_point": {
+        "point": "未经甲方书面同意不得改变用途，限制较严",
+        "source_clause_id": "clause_0004",
+        "legal_query": "租赁合同中限制承租人改变用途需出租人书面同意的条款效力",
+        "query_variants": [
+          "租赁用途变更 书面同意",
+          "承租人改变用途 限制"
+        ],
+        "concept_tag": "用途限制"
+      },
+      "risk_result": {
+        "clause_id": "clause_0004",
+        "concept_tag": "用途限制",
+        "legal_query": "租赁合同中限制承租人改变用途需出租人书面同意的条款效力",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定租赁房屋用途，未经甲方书面同意乙方不得将租赁房屋用于其他用途。"
+          ],
+          "reasoning": [
+            "合同约定特定用途，改变用途属于合同内容的变更。根据民法典第五百四十三条，变更合同需当事人协商一致。该条款要求承租人改变用途须经出租人书面同意，系双方对合同变更方式的约定，不违反法律强制性规定，合法有效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百四十三条",
+            "relevance": "DIRECT",
+            "reason": "该条规定合同变更须当事人协商一致，直接支持租赁合同中需经出租人书面同意方可变更用途的约定有效。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0006",
+        "text": "《租赁合同》（格式合同） | 第二条 租赁期限 | 第2款 | 2、乙方在履行本合同过程中曾拖欠租金、水电费、卫生费、物业费等其\n他费用的，不得享有优先承租权。",
+        "article_no": "第二条",
+        "article_title": "租赁期限",
+        "clause_no": "第2款",
+        "raw_content": "2、乙方在履行本合同过程中曾拖欠租金、水电费、卫生费、物业费等其\n他费用的，不得享有优先承租权。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第二条",
+          "article_title": "租赁期限",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 19,
+          "clause_index": 5
+        }
+      },
+      "review_point": {
+        "point": "拖欠费用不得享有优先承租权",
+        "source_clause_id": "clause_0006",
+        "legal_query": "租赁合同中优先承租权的行使条件",
+        "query_variants": [
+          "续租优先权",
+          "同等条件优先承租",
+          "拖欠租金是否丧失优先承租权"
+        ],
+        "concept_tag": "优先承租权"
+      },
+      "risk_result": {
+        "clause_id": "clause_0006",
+        "concept_tag": "优先承租权",
+        "legal_query": "租赁合同中优先承租权的行使条件",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "HIGH",
+          "category": "法定权利不当限制",
+          "summary": "合同约定曾拖欠费用的承租人不得享有优先承租权，与民法典第七百三十四条赋予的法定优先承租权直接冲突，可能被认定为无效。"
+        },
+        "analysis": {
+          "facts": [
+            "合同约定：乙方曾拖欠租金、水电费、卫生费、物业费等费用的，不得享有优先承租权。"
+          ],
+          "reasoning": [
+            "民法典第七百三十四条规定，租赁期限届满，房屋承租人享有以同等条件优先承租的权利，并未设置拖欠费用即丧失该权利的例外。",
+            "合同条款直接剥夺了拖欠费用承租人的法定优先承租权，构成对法定权利的不当限制，违反了该强制性规定，依据民法典第一百四十三条、第八条，该约定可能因违反法律而无效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第七百三十四条",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定了房屋承租人享有优先承租权，且未授权当事人以拖欠费用为由排除该权利。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除“不得享有优先承租权”的约定，或将其修改为：若乙方在租赁期间存在拖欠费用情形，出租人有权在同等条件下优先选择其他承租人，但乙方在合理期限内补正拖欠后仍可行使优先承租权。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [
+          "第七百三十四条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "法定权利不当限制",
+        "summary": "合同约定曾拖欠费用的承租人不得享有优先承租权，与民法典第七百三十四条赋予的法定优先承租权直接冲突，可能被认定为无效。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0007",
+        "text": "《租赁合同》（格式合同） | 第二条 租赁期限 | 第3款 | 3、乙方在租赁期间应当合法经营，合理使用租赁物，若经营相关活动\n的，经营的相关证件由乙方自行负责办理，乙方经营的项目应符合当地法\n规制度的要求并征得相关主管部门的同意，否则由此造成的损失由乙方自\n行承担，并承担由此给甲方带来的损失，甲方不负任何连带责任。",
+        "article_no": "第二条",
+        "article_title": "租赁期限",
+        "clause_no": "第3款",
+        "raw_content": "3、乙方在租赁期间应当合法经营，合理使用租赁物，若经营相关活动\n的，经营的相关证件由乙方自行负责办理，乙方经营的项目应符合当地法\n规制度的要求并征得相关主管部门的同意，否则由此造成的损失由乙方自\n行承担，并承担由此给甲方带来的损失，甲方不负任何连带责任。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第二条",
+          "article_title": "租赁期限",
+          "clause_no": "第3款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 20,
+          "clause_index": 6
+        }
+      },
+      "review_point": {
+        "point": "乙方经营违规损失自行承担并赔偿甲方",
+        "source_clause_id": "clause_0007",
+        "legal_query": "租赁合同中承租人违规经营的责任承担",
+        "query_variants": [
+          "承租人违法经营出租人责任",
+          "出租人连带责任免除条款效力"
+        ],
+        "concept_tag": "责任承担"
+      },
+      "risk_result": {
+        "clause_id": "clause_0007",
+        "concept_tag": "责任承担",
+        "legal_query": "租赁合同中承租人违规经营的责任承担",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "乙方（承租人）违规经营，相关证件未自行办理或项目不符合法规要求，由此造成的损失由乙方自行承担，并承担给甲方（出租人）带来的损失，甲方不负任何连带责任。"
+          ],
+          "reasoning": [
+            "该约定明确了因承租人自身违规经营导致的损失，由承租人自行承担，并赔偿给出租人造成的损失，符合民法典第577条关于违约方应承担违约责任的规定；",
+            "约定出租人不负连带责任，系双方对责任范围的内部划分，且法律并未规定出租人在此种情形下需承担连带责任，故不属于第506条规定的无效免责条款情形。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百七十七条",
+            "relevance": "DIRECT",
+            "reason": "该条规定违约方应当承担继续履行、采取补救措施或赔偿损失等违约责任，为承租人违规经营造成损失应自行承担并赔偿出租人提供了直接依据。"
+          },
+          {
+            "article": "第一百七十八条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定连带责任由法律规定或当事人约定，出租人无过错则无法定连带责任，合同明确排除其连带责任符合该原则。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "条款对承租人违规经营的责任划分清晰，符合违约责任自负原则，可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0008",
+        "text": "《租赁合同》（格式合同） | 第三条 租金计算及支付方式 | 第1款 | 1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "article_no": "第三条",
+        "article_title": "租金计算及支付方式",
+        "clause_no": "第1款",
+        "raw_content": "1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第三条",
+          "article_title": "租金计算及支付方式",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 31,
+          "clause_index": 7
+        }
+      },
+      "review_point": {
+        "point": "逾期超15日可断水断电",
+        "source_clause_id": "clause_0008",
+        "legal_query": "出租人能否因承租人逾期未交租金而中断供水供电",
+        "query_variants": [
+          "中止供水供电 自力救济"
+        ],
+        "concept_tag": "自力救济"
+      },
+      "risk_result": {
+        "clause_id": "clause_0008",
+        "concept_tag": "自力救济",
+        "legal_query": "出租人能否因承租人逾期未交租金而中断供水供电",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "ANALOGY",
+        "risk": {
+          "level": "MEDIUM",
+          "category": "自力救济无效风险",
+          "summary": "合同约定出租人有权因承租人逾期欠租而切断水源、电源，该自力救济方式缺乏法律依据，存在被认定为无效或构成侵权的风险。"
+        },
+        "analysis": {
+          "facts": [
+            "合同约定：乙方逾期未交租金，甲方有权切断水源、电源。"
+          ],
+          "reasoning": [
+            "合同约定赋予出租人在承租人逾期欠租时切断水电的权利。民法典第七百二十二条规定承租人拖欠租金的，出租人应催告在合理期限内支付，逾期不支付方可解除合同，但未授权采取断水断电措施。第九百四十四条虽直接规范物业服务合同，但明确禁止物业服务人采取停止供电、供水等方式催交物业费，该规定体现了立法对以停水停电方式自力催讨费用的否定态度。此法律原理可类推适用于租赁合同，故合同约定的断水断电条款与法律原则相悖，存在被认定无效的风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第七百二十二条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定承租人欠租时出租人的法定救济途径为催告后解除合同，表明立法未授权断水断电等自力救济方式。"
+          },
+          {
+            "article": "第九百四十四条",
+            "relevance": "SUPPORTING",
+            "reason": "该条明确禁止物业服务人采用停水停电方式催交物业费，其规范意旨可类推适用于租赁合同，否定出租人以断水断电催租的合法性。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除“并有权切断水源、电源”的约定。如承租人逾期欠租，应通过催告后解除合同或诉讼等法定途径主张权利。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [
+          "第七百二十二条",
+          "第九百四十四条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0008",
+        "concept_tag": "自力救济",
+        "legal_query": "出租人能否因承租人逾期未交租金而中断供水供电",
+        "original_status": "RISK_FOUND",
+        "verdict": "AFFIRMED",
+        "review_notes": "原分析将《民法典》第九百四十四条禁止物业以停水停电催费的规定类推适用于租赁合同，其规范目的（禁止利用优势地位中断基本服务）相通，类推关系成立，原风险结论合理。",
+        "analogy_validity": "VALID",
+        "fallback_attempted": false,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "RISK_FOUND",
+        "final_risk": {
+          "level": "MEDIUM",
+          "category": "自力救济无效风险",
+          "summary": "合同约定出租人有权因承租人逾期欠租而切断水源、电源，该自力救济方式缺乏法律依据，存在被认定为无效或构成侵权的风险。"
+        }
+      },
+      "review_required": true,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "MEDIUM",
+        "category": "自力救济无效风险",
+        "summary": "合同约定出租人有权因承租人逾期欠租而切断水源、电源，该自力救济方式缺乏法律依据，存在被认定为无效或构成侵权的风险。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0008",
+        "text": "《租赁合同》（格式合同） | 第三条 租金计算及支付方式 | 第1款 | 1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "article_no": "第三条",
+        "article_title": "租金计算及支付方式",
+        "clause_no": "第1款",
+        "raw_content": "1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第三条",
+          "article_title": "租金计算及支付方式",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 31,
+          "clause_index": 7
+        }
+      },
+      "review_point": {
+        "point": "逾期违约金每天千分之三",
+        "source_clause_id": "clause_0008",
+        "legal_query": "合同约定的逾期违约金比例是否超出法律允许的上限",
+        "query_variants": [],
+        "concept_tag": "违约金"
+      },
+      "risk_result": {
+        "clause_id": "clause_0008",
+        "concept_tag": "违约金",
+        "legal_query": "合同约定的逾期违约金比例是否超出法律允许的上限",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "现有法条（第五百八十五条）仅规定违约金过高可以调整，但未设定具体比例上限，且未提供损失事实，无法判断日千分之三是否“过分高于”损失。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大相关法律依据检索范围，或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0008",
+        "concept_tag": "违约金",
+        "legal_query": "合同约定的逾期违约金比例是否超出法律允许的上限",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "RESOLVED_BY_EXTERNAL_SEARCH",
+        "review_notes": "根据《最高人民法院关于审理买卖合同纠纷案件适用法律问题的解释》第十八条，逾期付款损失可参照LPR加计30%-50%计算，合同约定日千分之三的违约金远超此标准，存在被法院调减的风险。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "http://www.sdcourt.gov.cn/jningwensfy/385597/385598/8056781/index.html",
+          "http://www.sdcourt.gov.cn/nwglpt/resource/cms/article/3980673/8063635/2021122816200110795.pdf",
+          "http://gongbao.court.gov.cn/Details/ba1b35d94fe5430b29f99395323878.html",
+          "http://gongbao.court.gov.cn/Details/cb2cd1440b4de2de76d4a21c5b38cb.html",
+          "https://eqqfy.hncourt.gov.cn/public/detail.php?id=2880"
+        ],
+        "final_status": "RISK_FOUND",
+        "final_risk": {
+          "level": "HIGH",
+          "category": "违约责任",
+          "summary": "合同约定逾期违约金为日千分之三，年化利率极高，远超过司法实践中参考的LPR加计30%-50%的逾期付款损失标准，极有可能被法院认定为过分高于造成的损失而予以调减。"
+        }
+      },
+      "review_required": true,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "违约责任",
+        "summary": "合同约定逾期违约金为日千分之三，年化利率极高，远超过司法实践中参考的LPR加计30%-50%的逾期付款损失标准，极有可能被法院认定为过分高于造成的损失而予以调减。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0008",
+        "text": "《租赁合同》（格式合同） | 第三条 租金计算及支付方式 | 第1款 | 1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "article_no": "第三条",
+        "article_title": "租金计算及支付方式",
+        "clause_no": "第1款",
+        "raw_content": "1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第三条",
+          "article_title": "租金计算及支付方式",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 31,
+          "clause_index": 7
+        }
+      },
+      "review_point": {
+        "point": "租金逐年递增5%",
+        "source_clause_id": "clause_0008",
+        "legal_query": "租赁合同约定租金逐年递增是否有效",
+        "query_variants": [
+          "租金调整条款效力",
+          "递增租金 合同自由"
+        ],
+        "concept_tag": "租金调整"
+      },
+      "risk_result": {
+        "clause_id": "clause_0008",
+        "concept_tag": "租金调整",
+        "legal_query": "租赁合同约定租金逐年递增是否有效",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "PRINCIPLE",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "租赁合同为格式合同，约定租金每年递增5%。"
+          ],
+          "reasoning": [
+            "合同明确约定租金逐年递增5%，属于对价款计算方式的约定。民法典未禁止租金逐年递增，依据合同自由原则，当事人有权自主约定租金调整方式。第463条确认合同关系受法律保护，第510条表明价款约定不明时才需补充，现有明确约定应优先适用。递增5%的幅度未显示不合理加重承租人责任或排除其主要权利，不触及第497条格式条款无效情形。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第四百六十三条",
+            "relevance": "SUPPORTING",
+            "reason": "该条确认民法典调整合同关系，是合同自由原则的法源，为租金递增约定的效力提供一般法理基础。"
+          },
+          {
+            "article": "第五百一十条",
+            "relevance": "SUPPORTING",
+            "reason": "该条表明价款约定不明确时的补充规则，反证当事人已明确约定租金递增的，应从其约定，间接支持递增有效的结论。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前递增条款可保留；如出租方拟长期多次递增，可提示关注情势变更等特殊情况。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0008",
+        "concept_tag": "租金调整",
+        "legal_query": "租赁合同约定租金逐年递增是否有效",
+        "original_status": "NO_RISK",
+        "verdict": "AFFIRMED",
+        "review_notes": "合同自由原则支持租金递增约定的有效性，无违反法律强制性规定的情形，原结论正确。",
+        "analogy_validity": "VALID",
+        "fallback_attempted": false,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "NO_RISK",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0008",
+        "text": "《租赁合同》（格式合同） | 第三条 租金计算及支付方式 | 第1款 | 1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "article_no": "第三条",
+        "article_title": "租金计算及支付方式",
+        "clause_no": "第1款",
+        "raw_content": "1、租赁房屋每月包干租金为人民币： 。\n年租金为人民币: 。租金从第二年度开\n始较上一个年度递增 5%，第三年度较第二年度租金递增 5%，以此类推递\n增 5%。租金以现金转账的方式支付，乙方不得以任何理由延交租金，逾期\n甲方有权向乙方自逾期之日起每天按实欠租金的千分之三加收滞纳金，超\n过 15 日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断\n水源、电源。如乙方逾期超过 15 日未交清租金的，则甲方可终止本合同。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第三条",
+          "article_title": "租金计算及支付方式",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 31,
+          "clause_index": 7
+        }
+      },
+      "review_point": {
+        "point": "逾期超15日可终止合同",
+        "source_clause_id": "clause_0008",
+        "legal_query": "出租人因承租人逾期支付租金单方解除合同的条件",
+        "query_variants": [
+          "迟延支付租金 解除权",
+          "租赁合同法定解除"
+        ],
+        "concept_tag": "单方解除权"
+      },
+      "risk_result": {
+        "clause_id": "clause_0008",
+        "concept_tag": "单方解除权",
+        "legal_query": "出租人因承租人逾期支付租金单方解除合同的条件",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定：如乙方逾期超过15日未交清租金的，则甲方可终止本合同。"
+          ],
+          "reasoning": [
+            "合同约定了明确的解除事由（逾期超过15日未交清租金），该约定属于当事人对解除权的约定。",
+            "第五百六十二条第二款规定当事人可以约定一方解除合同的事由，解除事由发生时解除权人可以解除合同。合同约定未违反该规定，处于法律允许范围内，未发现明显法律风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百六十二条",
+            "relevance": "DIRECT",
+            "reason": "该条明确规定当事人可以约定解除合同的事由，直接支撑合同约定解除条件的有效性。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0009",
+        "text": "《租赁合同》（格式合同） | 第三条 租金计算及支付方式 | 第2款 | 2、租金每年结算一次，乙方应于签订本合同之日起 5 日内将第一年\n度的租金一次性缴交到甲方指定账户；乙方应于年度期满前一个月预交下\n一年度租金。",
+        "article_no": "第三条",
+        "article_title": "租金计算及支付方式",
+        "clause_no": "第2款",
+        "raw_content": "2、租金每年结算一次，乙方应于签订本合同之日起 5 日内将第一年\n度的租金一次性缴交到甲方指定账户；乙方应于年度期满前一个月预交下\n一年度租金。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第三条",
+          "article_title": "租金计算及支付方式",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 34,
+          "clause_index": 8
+        }
+      },
+      "review_point": {
+        "point": "年度期满前一个月预交下一年度租金",
+        "source_clause_id": "clause_0009",
+        "legal_query": "租赁合同约定提前一个月预交下一年度租金是否合理",
+        "query_variants": [
+          "预付租金 效力",
+          "租金支付期限"
+        ],
+        "concept_tag": "租金支付"
+      },
+      "risk_result": {
+        "clause_id": "clause_0009",
+        "concept_tag": "租金支付",
+        "legal_query": "租赁合同约定提前一个月预交下一年度租金是否合理",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "租金每年结算一次，年度期满前一个月预交下一年度租金。"
+          ],
+          "reasoning": [
+            "合同明确约定了租金支付期限为“年度期满前一个月预交”，符合《民法典》第七百二十一条关于“承租人应当按照约定的期限支付租金”的规定。该条以当事人约定优先，未对预交方式作出禁止性规定，因此该约定处于法律允许范围内。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第七百二十一条",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定租金支付期限以约定为准，为预交约定提供法律依据。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0011",
+        "text": "《租赁合同》（格式合同） | 第四条 各项费用的缴纳 | 第1款 | 1、租赁期间所发生的（含公共分摊部分）包括但不限于水费、电费、\n物业费、燃气费、卫生费（含化粪池清理费用）、网络、广电、电信等费\n用均由乙方按相关规定标准按时足额缴交，乙方偷水、偷电或逾期交纳各\n项应交费用的，甲方有权解除本合同。",
+        "article_no": "第四条",
+        "article_title": "各项费用的缴纳",
+        "clause_no": "第1款",
+        "raw_content": "1、租赁期间所发生的（含公共分摊部分）包括但不限于水费、电费、\n物业费、燃气费、卫生费（含化粪池清理费用）、网络、广电、电信等费\n用均由乙方按相关规定标准按时足额缴交，乙方偷水、偷电或逾期交纳各\n项应交费用的，甲方有权解除本合同。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第四条",
+          "article_title": "各项费用的缴纳",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 43,
+          "clause_index": 10
+        }
+      },
+      "review_point": {
+        "point": "乙方偷水、偷电或逾期交纳各项费用，甲方有权解除合同",
+        "source_clause_id": "clause_0011",
+        "legal_query": "承租人偷水偷电或逾期交费，出租人是否有权单方解除租赁合同",
+        "query_variants": [
+          "租赁合同解除条件",
+          "承租人违约解除合同"
+        ],
+        "concept_tag": "单方解除权"
+      },
+      "risk_result": {
+        "clause_id": "clause_0011",
+        "concept_tag": "单方解除权",
+        "legal_query": "承租人偷水偷电或逾期交费，出租人是否有权单方解除租赁合同",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定：乙方偷水、偷电或逾期交纳各项应交费用的，甲方有权解除本合同。"
+          ],
+          "reasoning": [
+            "合同明确将偷水偷电或逾期交费约定为解除事由；民法典第五百六十二条第二款规定当事人可以约定一方解除合同的事由，该约定未违反法律强制性规定；现有法条中不存在禁止以偷水偷电或逾期交费为由约定解除权的规定，故该约定有效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百六十二条",
+            "relevance": "DIRECT",
+            "reason": "该条第二款允许当事人约定解除合同的事由，直接支持合同中的约定解除权，为出租人单方解除提供法律依据。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0012",
+        "text": "《租赁合同》（格式合同） | 第四条 各项费用的缴纳 | 第2款 | 2、经三方协商确定，乙方在合同签订前将无息履约保证金（为保证\n乙方履约的违约金），即人民币： 交至甲方指定账\n户。在乙方不存在违约事项的情况下，且乙方按本合同约定履行相关清场\n等义务起 15 个工作日内就履约保证金退还乙方（不计利息），同时，乙方\n应向甲方交付收款收据，如乙方未能提供收款收据，则甲方有权不予退还。\n乙方不得主张以履约保证金冲抵应支付的租金和其他费用以及应承担的\n赔偿损失，除非甲方自愿冲抵。",
+        "article_no": "第四条",
+        "article_title": "各项费用的缴纳",
+        "clause_no": "第2款",
+        "raw_content": "2、经三方协商确定，乙方在合同签订前将无息履约保证金（为保证\n乙方履约的违约金），即人民币： 交至甲方指定账\n户。在乙方不存在违约事项的情况下，且乙方按本合同约定履行相关清场\n等义务起 15 个工作日内就履约保证金退还乙方（不计利息），同时，乙方\n应向甲方交付收款收据，如乙方未能提供收款收据，则甲方有权不予退还。\n乙方不得主张以履约保证金冲抵应支付的租金和其他费用以及应承担的\n赔偿损失，除非甲方自愿冲抵。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第四条",
+          "article_title": "各项费用的缴纳",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 48,
+          "clause_index": 11
+        }
+      },
+      "review_point": {
+        "point": "履约保证金不得冲抵租金和其他费用",
+        "source_clause_id": "clause_0012",
+        "legal_query": "租赁合同中约定履约保证金不得冲抵租金是否合法",
+        "query_variants": [
+          "押金与租金抵销",
+          "保证金用途限制"
+        ],
+        "concept_tag": "保证金"
+      },
+      "risk_result": {
+        "clause_id": "clause_0012",
+        "concept_tag": "保证金",
+        "legal_query": "租赁合同中约定履约保证金不得冲抵租金是否合法",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "PRINCIPLE",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定：履约保证金为无息保证金，在乙方无违约且履行清场义务后退还。",
+            "合同明确：乙方不得主张以履约保证金冲抵应支付的租金和其他费用以及应承担的赔偿损失，除非甲方自愿冲抵。"
+          ],
+          "reasoning": [
+            "第五百六十九条规定，当事人互负债务，标的物种类、品质不相同的，经协商一致，也可以抵销。该条款允许当事人自行约定是否抵销。",
+            "合同明确排除乙方单方主张抵销的权利，系双方对债务抵销的特别约定，属于双方真实意思表示，不违反法律强制性规定。",
+            "根据第四百六十五条，依法成立的合同受法律保护，对当事人具有法律约束力。因此，该约定合法有效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百六十九条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定当事人协商一致可以抵销，从反面支持当事人可以约定排除抵销，系合同自由范畴。"
+          },
+          {
+            "article": "第四百六十五条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定依法成立的合同受法律保护，为约定排除法定权利提供法律依据，支持无风险结论。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款关于履约保证金不得冲抵租金的约定属于当事人意思自治，可保留。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0012",
+        "concept_tag": "保证金",
+        "legal_query": "租赁合同中约定履约保证金不得冲抵租金是否合法",
+        "original_status": "NO_RISK",
+        "verdict": "AFFIRMED",
+        "review_notes": "合同约定排除法定抵销权系当事人意思自治，不违反法律强制性规定，原则依据成立。",
+        "analogy_validity": "VALID",
+        "fallback_attempted": false,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "NO_RISK",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0012",
+        "text": "《租赁合同》（格式合同） | 第四条 各项费用的缴纳 | 第2款 | 2、经三方协商确定，乙方在合同签订前将无息履约保证金（为保证\n乙方履约的违约金），即人民币： 交至甲方指定账\n户。在乙方不存在违约事项的情况下，且乙方按本合同约定履行相关清场\n等义务起 15 个工作日内就履约保证金退还乙方（不计利息），同时，乙方\n应向甲方交付收款收据，如乙方未能提供收款收据，则甲方有权不予退还。\n乙方不得主张以履约保证金冲抵应支付的租金和其他费用以及应承担的\n赔偿损失，除非甲方自愿冲抵。",
+        "article_no": "第四条",
+        "article_title": "各项费用的缴纳",
+        "clause_no": "第2款",
+        "raw_content": "2、经三方协商确定，乙方在合同签订前将无息履约保证金（为保证\n乙方履约的违约金），即人民币： 交至甲方指定账\n户。在乙方不存在违约事项的情况下，且乙方按本合同约定履行相关清场\n等义务起 15 个工作日内就履约保证金退还乙方（不计利息），同时，乙方\n应向甲方交付收款收据，如乙方未能提供收款收据，则甲方有权不予退还。\n乙方不得主张以履约保证金冲抵应支付的租金和其他费用以及应承担的\n赔偿损失，除非甲方自愿冲抵。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第四条",
+          "article_title": "各项费用的缴纳",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 48,
+          "clause_index": 11
+        }
+      },
+      "review_point": {
+        "point": "乙方未提供收款收据，甲方有权不予退还履约保证金",
+        "source_clause_id": "clause_0012",
+        "legal_query": "出租人能否以承租人未提供收款收据为由拒绝退还履约保证金",
+        "query_variants": [
+          "保证金返还条件",
+          "收款收据与返还义务"
+        ],
+        "concept_tag": "保证金返还"
+      },
+      "risk_result": {
+        "clause_id": "clause_0012",
+        "concept_tag": "保证金返还",
+        "legal_query": "出租人能否以承租人未提供收款收据为由拒绝退还履约保证金",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "现有法条主要涉及定金、保管、保理、融资租赁等制度，与普通租赁合同中履约保证金返还条件的效力无直接关联；未提供足以判断以提供收款收据作为返还条件的约定是否有效的具体法律依据。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大相关法律依据检索范围，或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0012",
+        "concept_tag": "保证金返还",
+        "legal_query": "出租人能否以承租人未提供收款收据为由拒绝退还履约保证金",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "AFFIRMED",
+        "review_notes": "wide_retrieval_articles 中无直接规范履约保证金返还条件的法条，external_search_results 中《合同编通则解释》第31条涉及非主要债务的履行抗辩，但无法据以判定“提供收据作为返还条件”的约定效力，整体仍缺乏充分法律依据。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": true,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "https://www.jiangyin.gov.cn/uploadfiles/202506/27/2025062713371417421112.pdf",
+          "https://cicc.court.gov.cn/html/1/380/385/12834.html",
+          "https://www.court.gov.cn/fabu/xiangqing/419382.html",
+          "https://www.spp.gov.cn/sscx/201502/t20150217_91462.shtml",
+          "http://gongbao.court.gov.cn/Details/7d57d7ce51236807da8e6672e55ebb.html"
+        ],
+        "final_status": "INSUFFICIENT_EVIDENCE",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "INSUFFICIENT_EVIDENCE",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0014",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第2款 | 2、租赁期间乙方应注意保护好甲方的财产，甲方租赁物按现状交付\n给乙方使用，租赁物及内部设施损毁，包括门窗、水电设施、水电线路设\n施的修缮费由乙方自行负责。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第2款",
+        "raw_content": "2、租赁期间乙方应注意保护好甲方的财产，甲方租赁物按现状交付\n给乙方使用，租赁物及内部设施损毁，包括门窗、水电设施、水电线路设\n施的修缮费由乙方自行负责。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 58,
+          "clause_index": 13
+        }
+      },
+      "review_point": {
+        "point": "乙方负责租赁物及内部设施损毁的修缮费",
+        "source_clause_id": "clause_0014",
+        "legal_query": "租赁合同中约定承租人承担租赁物及内部设施全部修缮费用是否有效",
+        "query_variants": [
+          "租赁物维修义务 承租人",
+          "租赁合同修缮费用承担"
+        ],
+        "concept_tag": "维修义务"
+      },
+      "risk_result": {
+        "clause_id": "clause_0014",
+        "concept_tag": "维修义务",
+        "legal_query": "租赁合同中约定承租人承担租赁物及内部设施全部修缮费用是否有效",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定：租赁物及内部设施（包括门窗、水电设施、水电线路设施）的修缮费由乙方（承租人）自行负责。",
+            "合同为格式合同，但未显示该约定排除了出租人的主要权利或加重了承租人的责任而当然无效。"
+          ],
+          "reasoning": [
+            "根据《民法典》第712条，出租人应当履行租赁物的维修义务，但当事人另有约定的除外。",
+            "合同明确约定由承租人承担修缮费用，属于当事人对维修义务的另行约定，法律允许此种约定。因此，该约定有效，未发现法律风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第七百一十二条",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定出租人维修义务可以由当事人另行约定，支持合同约定由承租人承担维修费用的有效性。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款属于法律允许的另行约定，可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0015",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第3款 | 3、在租赁期限内，乙方有权对所承租房屋的内部结构及活动墙体进\n行装饰、装修或进行必要的改造，但不得对外部结构、承重梁、减压梁等\n对房屋整体造成安全隐患的部分进行改造，不得在房屋的柱子、梁、承重\n墙钻孔、挖洞或改变房屋结构等。如因乙方的装饰、装修或改造行为造成\n房屋毁坏或存在安全隐患的，甲方除有权单方解除本合同并没收履约保证\n金外，还有权要求乙方承担相应的恢复原状、维修、赔偿等责任。若造成\n甲方损失的，甲乙有权向乙方追索，情节严重的，甲方有权上报主管部门。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第3款",
+        "raw_content": "3、在租赁期限内，乙方有权对所承租房屋的内部结构及活动墙体进\n行装饰、装修或进行必要的改造，但不得对外部结构、承重梁、减压梁等\n对房屋整体造成安全隐患的部分进行改造，不得在房屋的柱子、梁、承重\n墙钻孔、挖洞或改变房屋结构等。如因乙方的装饰、装修或改造行为造成\n房屋毁坏或存在安全隐患的，甲方除有权单方解除本合同并没收履约保证\n金外，还有权要求乙方承担相应的恢复原状、维修、赔偿等责任。若造成\n甲方损失的，甲乙有权向乙方追索，情节严重的，甲方有权上报主管部门。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第3款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 65,
+          "clause_index": 14
+        }
+      },
+      "review_point": {
+        "point": "甲方有权单方解除合同并没收履约保证金",
+        "source_clause_id": "clause_0015",
+        "legal_query": "租赁合同中因承租人装修不当出租人单方解除合同并没收保证金是否合法",
+        "query_variants": [
+          "单方解除权 装修",
+          "没收保证金 租赁合同"
+        ],
+        "concept_tag": "单方解除权"
+      },
+      "risk_result": {
+        "clause_id": "clause_0015",
+        "concept_tag": "单方解除权",
+        "legal_query": "租赁合同中因承租人装修不当出租人单方解除合同并没收保证金是否合法",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "现有法条（第七百一十一条）支持承租人未按约定方法使用租赁物致使损失时出租人解除合同，但对于合同同时约定的“没收履约保证金”是否合法，缺乏关于履约保证金性质、没收条件或限制的直接或可类推适用的规定，无法作出整体判断。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大相关法律依据检索范围（如定金、违约金调整、格式条款规制等），或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0015",
+        "concept_tag": "单方解除权",
+        "legal_query": "租赁合同中因承租人装修不当出租人单方解除合同并没收保证金是否合法",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "AFFIRMED",
+        "review_notes": "宽检索法条和外部搜索结果虽涉及装修责任和押金性质，但均未直接规范“没收履约保证金”的合法性，无法形成确定的法律判断，原证据不足结论维持。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": true,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "https://www.court.gov.cn/shenpan/xiangqing/1198.html",
+          "https://www.court.gov.cn/shenpan/xiangqing/190.html",
+          "http://gongbao.court.gov.cn/Details/1ba2a85c913753569685966e8ee1e6.html?sw=%E6%88%BF%E5%B1%8B%E7%A7%9F%E8%B5%81",
+          "http://gongbao.court.gov.cn/Details/1ba2a85c913753569685966e8ee1e6.html",
+          "http://www.sdcourt.gov.cn/wfgxqfy/442891/442848/8872295/index.html"
+        ],
+        "final_status": "INSUFFICIENT_EVIDENCE",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "INSUFFICIENT_EVIDENCE",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0016",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第4款 | 4、乙方在使用租赁房屋过程中，如非因甲方主体结构原因，租赁房屋或\n其附属设施出现或发生妨碍安全、正常使用的损坏或故障时，乙方应及时采\n取有效措施进行维修，防止缺陷的进一步扩大并告知甲方，维修费用由乙方\n自行承担；若因甲方总体结构性原因，甲方应在接到乙方通知后进行维修或\n直接委托乙方代为维修；乙方无法通知甲方或甲方不履行维修义务的，乙方\n可代为维修。发生特别紧急情况必须立即进行维修的，乙方应先行代为维修\n并及时将有关情况通知甲方，未能及时通知或采取可能之有效措施，导致损\n失扩大的，该(扩大)部分维修费用由乙方自行承担。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第4款",
+        "raw_content": "4、乙方在使用租赁房屋过程中，如非因甲方主体结构原因，租赁房屋或\n其附属设施出现或发生妨碍安全、正常使用的损坏或故障时，乙方应及时采\n取有效措施进行维修，防止缺陷的进一步扩大并告知甲方，维修费用由乙方\n自行承担；若因甲方总体结构性原因，甲方应在接到乙方通知后进行维修或\n直接委托乙方代为维修；乙方无法通知甲方或甲方不履行维修义务的，乙方\n可代为维修。发生特别紧急情况必须立即进行维修的，乙方应先行代为维修\n并及时将有关情况通知甲方，未能及时通知或采取可能之有效措施，导致损\n失扩大的，该(扩大)部分维修费用由乙方自行承担。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第4款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 73,
+          "clause_index": 15
+        }
+      },
+      "review_point": {
+        "point": "非因甲方主体结构原因，维修费用由乙方承担",
+        "source_clause_id": "clause_0016",
+        "legal_query": "租赁合同中约定非因主体结构原因维修费用由承租人承担是否有效",
+        "query_variants": [
+          "租赁物维修费用 承租人",
+          "附属设施维修责任"
+        ],
+        "concept_tag": "维修义务"
+      },
+      "risk_result": {
+        "clause_id": "clause_0016",
+        "concept_tag": "维修义务",
+        "legal_query": "租赁合同中约定非因主体结构原因维修费用由承租人承担是否有效",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定：非因甲方主体结构原因的损坏或故障，维修费用由乙方（承租人）自行承担。"
+          ],
+          "reasoning": [
+            "合同将维修费用承担与损坏原因挂钩，非主体结构原因的维修由承租人负责。",
+            "《民法典》第712条规定出租人应当履行租赁物的维修义务，但明确允许当事人另有约定。",
+            "该约定属于当事人对维修义务的另行安排，未违反强制性规定，按约定有效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第七百一十二条",
+            "relevance": "DIRECT",
+            "reason": "该条但书允许当事人另行约定维修义务，直接支持本案约定有效。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款关于非主体结构原因维修费用由承租人承担的约定有效，可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0016",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第4款 | 4、乙方在使用租赁房屋过程中，如非因甲方主体结构原因，租赁房屋或\n其附属设施出现或发生妨碍安全、正常使用的损坏或故障时，乙方应及时采\n取有效措施进行维修，防止缺陷的进一步扩大并告知甲方，维修费用由乙方\n自行承担；若因甲方总体结构性原因，甲方应在接到乙方通知后进行维修或\n直接委托乙方代为维修；乙方无法通知甲方或甲方不履行维修义务的，乙方\n可代为维修。发生特别紧急情况必须立即进行维修的，乙方应先行代为维修\n并及时将有关情况通知甲方，未能及时通知或采取可能之有效措施，导致损\n失扩大的，该(扩大)部分维修费用由乙方自行承担。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第4款",
+        "raw_content": "4、乙方在使用租赁房屋过程中，如非因甲方主体结构原因，租赁房屋或\n其附属设施出现或发生妨碍安全、正常使用的损坏或故障时，乙方应及时采\n取有效措施进行维修，防止缺陷的进一步扩大并告知甲方，维修费用由乙方\n自行承担；若因甲方总体结构性原因，甲方应在接到乙方通知后进行维修或\n直接委托乙方代为维修；乙方无法通知甲方或甲方不履行维修义务的，乙方\n可代为维修。发生特别紧急情况必须立即进行维修的，乙方应先行代为维修\n并及时将有关情况通知甲方，未能及时通知或采取可能之有效措施，导致损\n失扩大的，该(扩大)部分维修费用由乙方自行承担。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第4款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 73,
+          "clause_index": 15
+        }
+      },
+      "review_point": {
+        "point": "乙方未能及时通知或采取有效措施导致损失扩大的，扩大部分维修费用由乙方承担",
+        "source_clause_id": "clause_0016",
+        "legal_query": "承租人未及时通知维修导致损失扩大，扩大部分费用由承租人承担是否合法",
+        "query_variants": [
+          "承租人通知义务 损失扩大",
+          "维修费用 扩大损失"
+        ],
+        "concept_tag": "通知义务"
+      },
+      "risk_result": {
+        "clause_id": "clause_0016",
+        "concept_tag": "通知义务",
+        "legal_query": "承租人未及时通知维修导致损失扩大，扩大部分费用由承租人承担是否合法",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "ANALOGY",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "在特别紧急情况下，承租人应先行维修并及时通知出租人。",
+            "若承租人未能及时通知或采取有效措施导致损失扩大，该扩大部分维修费用由承租人承担。"
+          ],
+          "reasoning": [
+            "合同约定承租人未及时通知导致损失扩大时自负扩大部分费用，实质是将未履行通知义务造成的损失归属过错方承担。",
+            "《民法典》第八百五十八条虽位于技术合同章，但其关于‘未及时通知并采取适当措施致使损失扩大，应就扩大的损失承担责任’的规则，体现了法律对通知止损义务的普遍要求，可类推适用于本案类似情形。",
+            "同时，《民法典》第五百九十二条确立的过失相抵原则亦支持基于过错分配损失，承租人因自身过错未通知，对扩大损失的发生具有原因力，由其承担该部分费用符合公平原则。",
+            "因此，该约定未违反强制性规定，处于当事人可自行约定的合理范围内。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第八百五十八条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定技术开发合同中未及时通知并采取适当措施导致损失扩大的，应就扩大的损失承担责任；该规则可类推适用于本案承租人未及时通知导致损失扩大的情形，支持承租人自负扩大费用的合法性。"
+          },
+          {
+            "article": "第五百九十二条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定当事人一方违约造成对方损失，对方对损失发生有过错的，可以减少相应赔偿额；本案承租人未通知行为本身具有过错，应由其承担扩大损失，符合过失相抵原则。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0016",
+        "concept_tag": "通知义务",
+        "legal_query": "承租人未及时通知维修导致损失扩大，扩大部分费用由承租人承担是否合法",
+        "original_status": "NO_RISK",
+        "verdict": "AFFIRMED",
+        "review_notes": "类推适用第858条的通知止损规则合理，租赁合同中的维修通知义务与之在规范目的和利益结构上相通，未超出法条合理延伸范围。",
+        "analogy_validity": "VALID",
+        "fallback_attempted": false,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "NO_RISK",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0017",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第5款 | 5、乙方在租赁过程中，应当注意用火用电的防护，不得随意更改线路，\n特别注意电路老化的检修问题，造成非甲方原因导致线路用电超负荷、钙化\n等用电用火安全事故的，引起的一切责任均由乙方自行负责。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第5款",
+        "raw_content": "5、乙方在租赁过程中，应当注意用火用电的防护，不得随意更改线路，\n特别注意电路老化的检修问题，造成非甲方原因导致线路用电超负荷、钙化\n等用电用火安全事故的，引起的一切责任均由乙方自行负责。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第5款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 76,
+          "clause_index": 16
+        }
+      },
+      "review_point": {
+        "point": "非甲方原因导致用电安全事故，一切责任由乙方负责",
+        "source_clause_id": "clause_0017",
+        "legal_query": "租赁合同中约定非出租人原因导致的用电安全事故全部责任由承租人承担是否有效",
+        "query_variants": [
+          "用电安全责任 承租人",
+          "租赁物安全事故责任分配"
+        ],
+        "concept_tag": "责任分配"
+      },
+      "risk_result": {
+        "clause_id": "clause_0017",
+        "concept_tag": "责任分配",
+        "legal_query": "租赁合同中约定非出租人原因导致的用电安全事故全部责任由承租人承担是否有效",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "现有法条主要涉及承租人保管义务、免责条款无效的一般情形以及融资租赁等特殊规则，缺乏关于租赁合同中用电安全事故责任分担有效性的直接规定，且未提供格式条款效力判定的依据，无法可靠回答本问题。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大相关法律依据检索范围，特别是格式条款控制、租赁物安全义务等规定，或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0017",
+        "concept_tag": "责任分配",
+        "legal_query": "租赁合同中约定非出租人原因导致的用电安全事故全部责任由承租人承担是否有效",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "AFFIRMED",
+        "review_notes": "本地法条库未提供格式条款效力认定等直接规范依据，外部搜索结果亦未包含民法典关于免责条款无效的权威规定，无法回答该问题，需进一步人工复核。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": true,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "http://www.npc.gov.cn/zgrdw//npc//flsyywd/minshang/2000-11/25/content_8375.htm",
+          "https://www.gjxfj.gov.cn/gjxfj/fgwj/flfg/webinfo/2014/05/1601761496866055.htm",
+          "http://gongbao.court.gov.cn/Details/61fd4a5b8bdabc76bceebde4f74d74.html",
+          "https://www.spp.gov.cn/spp/ssmfdyflvdtpgz/202008/t20200831_478413.shtml",
+          "https://www.a-court.gov.cn/xxfb/no1court_412/docs/202308/d_3967006.html"
+        ],
+        "final_status": "INSUFFICIENT_EVIDENCE",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "INSUFFICIENT_EVIDENCE",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0018",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第6款 | 6、本合同终止后，租赁房屋内的货物及其他属于乙方的可移动物品（如\n办公设备、桌椅等）归乙方所有，商铺内的装饰、装修及其它不可移动的\n物品或设施、设备（包括灯具、门窗、马桶、洗手台等）部分归甲方所有，\n乙方不得故意毁坏，甲方无须对乙方的一切装修费用给予任何补偿，乙方\n应在合同终止前十日内对其所租赁房屋进行清场，否则视乙方所遗留在房\n屋的货物或物品为遗弃物，所有权归甲方所有，甲方有权自行处置。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第6款",
+        "raw_content": "6、本合同终止后，租赁房屋内的货物及其他属于乙方的可移动物品（如\n办公设备、桌椅等）归乙方所有，商铺内的装饰、装修及其它不可移动的\n物品或设施、设备（包括灯具、门窗、马桶、洗手台等）部分归甲方所有，\n乙方不得故意毁坏，甲方无须对乙方的一切装修费用给予任何补偿，乙方\n应在合同终止前十日内对其所租赁房屋进行清场，否则视乙方所遗留在房\n屋的货物或物品为遗弃物，所有权归甲方所有，甲方有权自行处置。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第6款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 82,
+          "clause_index": 17
+        }
+      },
+      "review_point": {
+        "point": "遗弃物所有权归甲方",
+        "source_clause_id": "clause_0018",
+        "legal_query": "租赁合同终止后承租人遗留物品是否视为遗弃物归出租人所有",
+        "query_variants": [
+          "遗弃物所有权取得",
+          "租赁物遗留物品处置"
+        ],
+        "concept_tag": "所有权取得"
+      },
+      "risk_result": {
+        "clause_id": "clause_0018",
+        "concept_tag": "所有权取得",
+        "legal_query": "租赁合同终止后承租人遗留物品是否视为遗弃物归出租人所有",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "现有法条主要规范善意取得、遗失物、添附等所有权取得特别规则及融资租赁、租赁合同一般规定，未包含承租人遗留物品视为遗弃物取得所有权的明文，亦缺乏格式条款效力等判断约定效力的必要一般条款，无法形成可靠结论。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大检索范围，补充民法典关于格式条款效力、合同无效情形及先占制度的相关规定，或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0018",
+        "concept_tag": "所有权取得",
+        "legal_query": "租赁合同终止后承租人遗留物品是否视为遗弃物归出租人所有",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "AFFIRMED",
+        "review_notes": "广泛检索及联网搜索未发现直接规定遗留物品所有权归属的法条或权威裁判规则，法官提示仅涉及减损义务，未明确肯定出租人取得所有权，法律依据仍不足，维持原结论。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": true,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "https://www.mianchi.gov.cn/23450/616849056/1814050.html",
+          "http://gongbao.court.gov.cn/Details/a1813cb82d6917f32b9d3a20240465.html",
+          "http://fy.huaian.gov.cn/upload/2022-01/76aa7dc8-1bb2-4a10-844e-950e36e0cfef.pdf",
+          "https://www.court.gov.cn/fabu/xiangqing/70.html",
+          "http://gongbao.court.gov.cn/Details/1ba2a85c913753569685966e8ee1e6.html"
+        ],
+        "final_status": "INSUFFICIENT_EVIDENCE",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "INSUFFICIENT_EVIDENCE",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0018",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第6款 | 6、本合同终止后，租赁房屋内的货物及其他属于乙方的可移动物品（如\n办公设备、桌椅等）归乙方所有，商铺内的装饰、装修及其它不可移动的\n物品或设施、设备（包括灯具、门窗、马桶、洗手台等）部分归甲方所有，\n乙方不得故意毁坏，甲方无须对乙方的一切装修费用给予任何补偿，乙方\n应在合同终止前十日内对其所租赁房屋进行清场，否则视乙方所遗留在房\n屋的货物或物品为遗弃物，所有权归甲方所有，甲方有权自行处置。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第6款",
+        "raw_content": "6、本合同终止后，租赁房屋内的货物及其他属于乙方的可移动物品（如\n办公设备、桌椅等）归乙方所有，商铺内的装饰、装修及其它不可移动的\n物品或设施、设备（包括灯具、门窗、马桶、洗手台等）部分归甲方所有，\n乙方不得故意毁坏，甲方无须对乙方的一切装修费用给予任何补偿，乙方\n应在合同终止前十日内对其所租赁房屋进行清场，否则视乙方所遗留在房\n屋的货物或物品为遗弃物，所有权归甲方所有，甲方有权自行处置。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第6款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 82,
+          "clause_index": 17
+        }
+      },
+      "review_point": {
+        "point": "装修费用不予补偿且归甲方",
+        "source_clause_id": "clause_0018",
+        "legal_query": "租赁合同终止后出租人是否应补偿承租人装修费用",
+        "query_variants": [
+          "装饰装修残值补偿",
+          "附合装修归属"
+        ],
+        "concept_tag": "装修补偿"
+      },
+      "risk_result": {
+        "clause_id": "clause_0018",
+        "concept_tag": "装修补偿",
+        "legal_query": "租赁合同终止后出租人是否应补偿承租人装修费用",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定：合同终止后，商铺内的装饰、装修及其它不可移动物品或设施、设备归甲方所有，甲方无须对乙方的一切装修费用给予任何补偿。"
+          ],
+          "reasoning": [
+            "合同明确约定装修归属出租人且不补偿；根据民法典第三百二十二条，因附合产生的物的归属，有约定的按照约定。该约定系双方真实意思，法律未予禁止，故在当前审查点下未发现明显风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第三百二十二条",
+            "relevance": "DIRECT",
+            "reason": "该条规定因附合产生的物的归属有约定的从其约定，合同约定装修归出租人所有符合该规则，为不补偿提供了物权基础。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0019",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第7款 | 7、乙方应当根据本合同约定承担责任，若由此造成甲方损失的，乙\n方应全额赔偿且在房屋重新招租时不再享有优先权。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第7款",
+        "raw_content": "7、乙方应当根据本合同约定承担责任，若由此造成甲方损失的，乙\n方应全额赔偿且在房屋重新招租时不再享有优先权。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第7款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 84,
+          "clause_index": 18
+        }
+      },
+      "review_point": {
+        "point": "赔偿后丧失优先承租权",
+        "source_clause_id": "clause_0019",
+        "legal_query": "承租人违约赔偿后出租人能否剥夺其优先承租权",
+        "query_variants": [
+          "优先承租权丧失条件",
+          "租赁合同优先续租权"
+        ],
+        "concept_tag": "优先承租权"
+      },
+      "risk_result": {
+        "clause_id": "clause_0019",
+        "concept_tag": "优先承租权",
+        "legal_query": "承租人违约赔偿后出租人能否剥夺其优先承租权",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "《民法典》第七百三十四条仅赋予承租人优先承租权，未涉及该权利能否通过约定放弃或剥夺；其他法条主要规范优先购买权及合同一般规则，无法直接判断违约后剥夺优先承租权约定的效力。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大相关法律依据检索范围，或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0019",
+        "concept_tag": "优先承租权",
+        "legal_query": "承租人违约赔偿后出租人能否剥夺其优先承租权",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "AFFIRMED",
+        "review_notes": "宽检索及外部搜索均未找到直接规范违约后剥夺优先承租权的法条或权威解释，原证据不足结论成立。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": true,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "https://pqqfy.hncourt.gov.cn/public/detail.php?id=1554",
+          "https://www.court.gov.cn/shenpan/xiangqing/6147.html",
+          "https://rmft.court.gov.cn/1850/ywzd/2967.jhtml",
+          "https://www.court.gov.cn/fabu/xiangqing/242911.html",
+          "http://www.ordoskbs.jcy.gov.cn/yasf/202405/t20240510_6456838.shtml"
+        ],
+        "final_status": "INSUFFICIENT_EVIDENCE",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "INSUFFICIENT_EVIDENCE",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0020",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第8款 | 8、租赁期间乙方应规范经营，乙方在租赁期间内的人身和财产安全\n由乙方自行负责。在租赁期内，乙方是该房屋的时间管理人，该房屋内发\n生的所有安全事故都由乙方承担，与甲方无关。包括但不限于高空抛物、\n水电使用不当，在房间内摔倒，给乙方及同住人造成的人身伤害，甲方都\n不承担任何责任。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第8款",
+        "raw_content": "8、租赁期间乙方应规范经营，乙方在租赁期间内的人身和财产安全\n由乙方自行负责。在租赁期内，乙方是该房屋的时间管理人，该房屋内发\n生的所有安全事故都由乙方承担，与甲方无关。包括但不限于高空抛物、\n水电使用不当，在房间内摔倒，给乙方及同住人造成的人身伤害，甲方都\n不承担任何责任。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第8款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 85,
+          "clause_index": 19
+        }
+      },
+      "review_point": {
+        "point": "人身财产安全由乙方自行负责",
+        "source_clause_id": "clause_0020",
+        "legal_query": "租赁合同中出租人能否通过约定免除安全保障义务",
+        "query_variants": [
+          "出租人安全保障义务免责",
+          "人身损害免责条款效力"
+        ],
+        "concept_tag": "免责条款"
+      },
+      "risk_result": {
+        "clause_id": "clause_0020",
+        "concept_tag": "免责条款",
+        "legal_query": "租赁合同中出租人能否通过约定免除安全保障义务",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "HIGH",
+          "category": "无效免责条款",
+          "summary": "合同约定出租人对租赁期间内发生的一切安全事故（包括造成承租方人身伤害）均不承担责任，该约定因违反民法典第五百零六条关于人身损害免责无效的规定而无效。"
+        },
+        "analysis": {
+          "facts": [
+            "合同约定租赁期间乙方是该房屋的时间管理人，该房屋内发生的所有安全事故都由乙方承担，与甲方无关，包括但不限于高空抛物、水电使用不当，在房间内摔倒，给乙方及同住人造成的人身伤害，甲方都不承担任何责任。"
+          ],
+          "reasoning": [
+            "合同条款规定出租人对租赁期间内发生的所有安全事故（包括造成承租方人身伤害）均免责；民法典第五百零六条明确规定造成对方人身损害的免责条款无效；因此，该约定因违反法律强制性规定而无效，出租人不能通过此约定免除其安全保障义务。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百零六条",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定合同中造成对方人身损害的免责条款无效，本案条款对一切人身伤害免责，包括出租人过错造成的情形，与该条抵触。"
+          },
+          {
+            "article": "第四百九十七条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定格式条款具有本法第五百零六条规定的无效情形的无效，本案为格式合同，进一步佐证免责条款无效。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除‘该房屋内发生的所有安全事故都由乙方承担，与甲方无关’及‘包括但不限于……甲方都不承担任何责任’的绝对免责表述。可修改为：‘因乙方自身过错或第三人原因导致的人身、财产损害，由过错方承担责任；若因租赁物本身瑕疵或甲方未尽合理维护义务导致损害的，甲方依法承担相应责任。’"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第五百零六条",
+          "第四百九十七条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "无效免责条款",
+        "summary": "合同约定出租人对租赁期间内发生的一切安全事故（包括造成承租方人身伤害）均不承担责任，该约定因违反民法典第五百零六条关于人身损害免责无效的规定而无效。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0020",
+        "text": "《租赁合同》（格式合同） | 第五条 租赁期间的装修、修缮、安全责任 | 第8款 | 8、租赁期间乙方应规范经营，乙方在租赁期间内的人身和财产安全\n由乙方自行负责。在租赁期内，乙方是该房屋的时间管理人，该房屋内发\n生的所有安全事故都由乙方承担，与甲方无关。包括但不限于高空抛物、\n水电使用不当，在房间内摔倒，给乙方及同住人造成的人身伤害，甲方都\n不承担任何责任。",
+        "article_no": "第五条",
+        "article_title": "租赁期间的装修、修缮、安全责任",
+        "clause_no": "第8款",
+        "raw_content": "8、租赁期间乙方应规范经营，乙方在租赁期间内的人身和财产安全\n由乙方自行负责。在租赁期内，乙方是该房屋的时间管理人，该房屋内发\n生的所有安全事故都由乙方承担，与甲方无关。包括但不限于高空抛物、\n水电使用不当，在房间内摔倒，给乙方及同住人造成的人身伤害，甲方都\n不承担任何责任。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第五条",
+          "article_title": "租赁期间的装修、修缮、安全责任",
+          "clause_no": "第8款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 85,
+          "clause_index": 19
+        }
+      },
+      "review_point": {
+        "point": "房屋内所有安全事故由乙方承担",
+        "source_clause_id": "clause_0020",
+        "legal_query": "租赁合同中出租人能否通过约定免除全部安全事故责任",
+        "query_variants": [
+          "出租人侵权责任免除",
+          "安全事故责任分配"
+        ],
+        "concept_tag": "免责条款"
+      },
+      "risk_result": {
+        "clause_id": "clause_0020",
+        "concept_tag": "免责条款",
+        "legal_query": "租赁合同中出租人能否通过约定免除全部安全事故责任",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "HIGH",
+          "category": "免责条款无效",
+          "summary": "合同约定‘所有安全事故都由乙方承担，与甲方无关’以及‘包括但不限于……给乙方及同住人造成的人身伤害，甲方都不承担任何责任’，属于免除造成对方人身损害的责任，依据民法典第五百零六条第一项，该免责条款无效。"
+        },
+        "analysis": {
+          "facts": [
+            "合同约定：租赁期间，乙方自行负责人身和财产安全，是该房屋的时间管理人，房屋内发生的所有安全事故都由乙方承担，与甲方无关，包括但不限于高空抛物、水电使用不当、在房间内摔倒造成的人身伤害，甲方不承担任何责任。"
+          ],
+          "reasoning": [
+            "合同条款约定出租人对承租人及同住人的人身伤害一概免责，未区分事故发生原因或出租人是否存在过错；民法典第五百零六条第一项规定，合同中造成对方人身损害的免责条款无效；因此，该免责约定因违反法律强制性规定而无效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百零六条 合同中的下列免责条款无效：（一）造成对方人身损害的；（二）因故意或者重大过失造成对方财产损失的。",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定了造成人身损害的免责条款无效，本案合同约定免除出租人对承租人及同住人人身伤害的全部责任，与之直接冲突。"
+          },
+          {
+            "article": "第一千一百九十八条 宾馆、商场、银行、车站、机场、体育场馆、娱乐场所等经营场所、公共场所的经营者、管理者或者群众性活动的组织者，未尽到安全保障义务，造成他人损害的，应当承担侵权责任。因第三人的行为造成他人损害的，由第三人承担侵权责任；经营者、管理者或者组织者未尽到安全保障义务的，承担相应的补充责任。",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定了经营场所管理者的安全保障义务，出租人对租赁房屋可能负有类似义务，其通过格式条款预先免除该义务导致的责任，进一步佐证免责条款的不合理性。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除‘所有安全事故都由乙方承担，与甲方无关’及‘甲方都不承担任何责任’等免除人身损害责任的表述，修改为：因出租人未尽到维修、管理义务或存在其他过错导致安全事故的，出租人依法承担相应责任；承租人因自身使用不当或第三人原因造成的损害，由承租人自行负责。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第五百零六条",
+          "第一千一百九十八条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "免责条款无效",
+        "summary": "合同约定‘所有安全事故都由乙方承担，与甲方无关’以及‘包括但不限于……给乙方及同住人造成的人身伤害，甲方都不承担任何责任’，属于免除造成对方人身损害的责任，依据民法典第五百零六条第一项，该免责条款无效。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0021",
+        "text": "《租赁合同》（格式合同） | 第六条 违约责任 | 第1款 | 1、乙方应严格按照本合同之约定按时足额向甲方支付租金，逾期支\n付的，甲方有权采取停水、停电、锁门等措施，同时，乙方应按逾期支付\n金额每月 2%向甲方支付违约金；逾期达 30 天未付清的，甲方有权单方解\n除本合同。甲方有权向乙方要求合同保证金的 3 倍金额作为违约金并承担\n追回权益而发生的费用（包括但是不限于诉讼费、实际损失、律师费、保\n全保险费等）。",
+        "article_no": "第六条",
+        "article_title": "违约责任",
+        "clause_no": "第1款",
+        "raw_content": "1、乙方应严格按照本合同之约定按时足额向甲方支付租金，逾期支\n付的，甲方有权采取停水、停电、锁门等措施，同时，乙方应按逾期支付\n金额每月 2%向甲方支付违约金；逾期达 30 天未付清的，甲方有权单方解\n除本合同。甲方有权向乙方要求合同保证金的 3 倍金额作为违约金并承担\n追回权益而发生的费用（包括但是不限于诉讼费、实际损失、律师费、保\n全保险费等）。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第六条",
+          "article_title": "违约责任",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 96,
+          "clause_index": 20
+        }
+      },
+      "review_point": {
+        "point": "逾期支付租金可停水停电锁门",
+        "source_clause_id": "clause_0021",
+        "legal_query": "出租人能否因承租人逾期未交租金而中断供水供电",
+        "query_variants": [
+          "自力救济 停水停电",
+          "租赁合同 中止服务"
+        ],
+        "concept_tag": "自力救济"
+      },
+      "risk_result": {
+        "clause_id": "clause_0021",
+        "concept_tag": "自力救济",
+        "legal_query": "出租人能否因承租人逾期未交租金而中断供水供电",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "ANALOGY",
+        "risk": {
+          "level": "HIGH",
+          "category": "无权自力救济",
+          "summary": "合同约定出租人有权采取停水、停电措施，但现行法律并未赋予租赁合同出租人此类自力救济权利，该约定与法律确定的债务催收正当途径相悖，并可能损害承租人基本生活权益。"
+        },
+        "analysis": {
+          "facts": [
+            "合同为租赁合同，约定承租人逾期支付租金时，甲方（出租人）有权采取停水、停电、锁门等措施。"
+          ],
+          "reasoning": [
+            "租赁合同下，承租人逾期支付租金，法律明确赋予出租人的权利为请求支付租金、请求解除合同（《民法典》第七百二十二条），并未授权出租人擅自中断供水供电。",
+            "对金钱债务的履行，债权人仅能请求支付（《民法典》第五百七十九条），自力强制执行手段缺乏法律依据。",
+            "《民法典》第九百四十四条第三款明确禁止物业服务人采取停止供电、供水等方式催交物业费，该条款虽直接规范物业服务合同，但其保护居民基本生活条件的立法精神可类推适用于租赁关系，进一步印证出租人无权采取此类措施。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第七百二十二条",
+            "relevance": "SUPPORTING",
+            "reason": "该条设定承租人欠租时出租人的法定救济仅限于请求支付或解除合同，未授权其他自力救济。"
+          },
+          {
+            "article": "第五百七十九条",
+            "relevance": "SUPPORTING",
+            "reason": "该条明确金钱债务的履行只能通过请求支付实现，出租人不得以停水停电方式自力执行。"
+          },
+          {
+            "article": "第九百四十四条",
+            "relevance": "SUPPORTING",
+            "reason": "该条禁止物业服务人采取停水停电方式催交费用，其保障基本生活权益的精神可类推适用于类似租赁关系。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除“甲方有权采取停水、停电、锁门等措施”的约定，出租人仅可依据法定途径（如催告、解除合同、提起诉讼）主张权利。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [
+          "第七百二十二条",
+          "第五百七十九条",
+          "第九百四十四条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0021",
+        "concept_tag": "自力救济",
+        "legal_query": "出租人能否因承租人逾期未交租金而中断供水供电",
+        "original_status": "RISK_FOUND",
+        "verdict": "AFFIRMED",
+        "review_notes": "类推适用《民法典》第九百四十四条第三款禁止停水停电催费的规定于租赁关系，因两者均涉及对基本生活条件的保障，调整对象和规范目的相通，类推有效。",
+        "analogy_validity": "VALID",
+        "fallback_attempted": false,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "RISK_FOUND",
+        "final_risk": {
+          "level": "HIGH",
+          "category": "无权自力救济",
+          "summary": "合同约定出租人有权采取停水、停电措施，但现行法律并未赋予租赁合同出租人此类自力救济权利，该约定与法律确定的债务催收正当途径相悖，并可能损害承租人基本生活权益。"
+        }
+      },
+      "review_required": true,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "无权自力救济",
+        "summary": "合同约定出租人有权采取停水、停电措施，但现行法律并未赋予租赁合同出租人此类自力救济权利，该约定与法律确定的债务催收正当途径相悖，并可能损害承租人基本生活权益。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0021",
+        "text": "《租赁合同》（格式合同） | 第六条 违约责任 | 第1款 | 1、乙方应严格按照本合同之约定按时足额向甲方支付租金，逾期支\n付的，甲方有权采取停水、停电、锁门等措施，同时，乙方应按逾期支付\n金额每月 2%向甲方支付违约金；逾期达 30 天未付清的，甲方有权单方解\n除本合同。甲方有权向乙方要求合同保证金的 3 倍金额作为违约金并承担\n追回权益而发生的费用（包括但是不限于诉讼费、实际损失、律师费、保\n全保险费等）。",
+        "article_no": "第六条",
+        "article_title": "违约责任",
+        "clause_no": "第1款",
+        "raw_content": "1、乙方应严格按照本合同之约定按时足额向甲方支付租金，逾期支\n付的，甲方有权采取停水、停电、锁门等措施，同时，乙方应按逾期支付\n金额每月 2%向甲方支付违约金；逾期达 30 天未付清的，甲方有权单方解\n除本合同。甲方有权向乙方要求合同保证金的 3 倍金额作为违约金并承担\n追回权益而发生的费用（包括但是不限于诉讼费、实际损失、律师费、保\n全保险费等）。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第六条",
+          "article_title": "违约责任",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 96,
+          "clause_index": 20
+        }
+      },
+      "review_point": {
+        "point": "逾期支付租金每月2%违约金",
+        "source_clause_id": "clause_0021",
+        "legal_query": "合同约定的逾期违约金比例是否超出法律允许的上限",
+        "query_variants": [
+          "月息2% 违约金 过高",
+          "违约金 司法调整"
+        ],
+        "concept_tag": "违约金"
+      },
+      "risk_result": {
+        "clause_id": "clause_0021",
+        "concept_tag": "违约金",
+        "legal_query": "合同约定的逾期违约金比例是否超出法律允许的上限",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "MEDIUM",
+          "category": "违约金约定过高",
+          "summary": "合同约定逾期支付租金按月2%支付违约金，该比例年化达24%，存在被认定为过分高于实际损失而由司法调整的风险。"
+        },
+        "analysis": {
+          "facts": [
+            "乙方逾期支付租金的，应按逾期支付金额每月2%向甲方支付违约金。"
+          ],
+          "reasoning": [
+            "合同约定“逾期支付金额每月2%”的违约金计算方法。",
+            "《民法典》第五百八十五条规定，约定的违约金过分高于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以适当减少。",
+            "逾期付款造成的损失通常为资金占用损失，参照贷款市场报价利率，月2%（年化24%）的违约金远高于该基准，在无特别情节的情况下易被认定为“过分高于造成的损失”。",
+            "因此，该条款存在被司法调减的法律风险，当前约定的比例可能超出法律允许的弹性上限。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百八十五条",
+            "relevance": "DIRECT",
+            "reason": "该条规定了违约金调整规则，是判断约定比例是否过高的直接依据。"
+          },
+          {
+            "article": "第五百八十四条",
+            "relevance": "SUPPORTING",
+            "reason": "该条明确了违约损失赔偿的范围，为判断违约金是否过高提供损失计算基准。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "将“每月2%”修改为合理比例，如参照全国银行间同业拆借中心公布的贷款市场报价利率（LPR）上浮30%-50%计算，并与实际损失挂钩。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [
+          "第五百八十五条",
+          "第五百八十四条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "MEDIUM",
+        "category": "违约金约定过高",
+        "summary": "合同约定逾期支付租金按月2%支付违约金，该比例年化达24%，存在被认定为过分高于实际损失而由司法调整的风险。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0021",
+        "text": "《租赁合同》（格式合同） | 第六条 违约责任 | 第1款 | 1、乙方应严格按照本合同之约定按时足额向甲方支付租金，逾期支\n付的，甲方有权采取停水、停电、锁门等措施，同时，乙方应按逾期支付\n金额每月 2%向甲方支付违约金；逾期达 30 天未付清的，甲方有权单方解\n除本合同。甲方有权向乙方要求合同保证金的 3 倍金额作为违约金并承担\n追回权益而发生的费用（包括但是不限于诉讼费、实际损失、律师费、保\n全保险费等）。",
+        "article_no": "第六条",
+        "article_title": "违约责任",
+        "clause_no": "第1款",
+        "raw_content": "1、乙方应严格按照本合同之约定按时足额向甲方支付租金，逾期支\n付的，甲方有权采取停水、停电、锁门等措施，同时，乙方应按逾期支付\n金额每月 2%向甲方支付违约金；逾期达 30 天未付清的，甲方有权单方解\n除本合同。甲方有权向乙方要求合同保证金的 3 倍金额作为违约金并承担\n追回权益而发生的费用（包括但是不限于诉讼费、实际损失、律师费、保\n全保险费等）。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第六条",
+          "article_title": "违约责任",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 96,
+          "clause_index": 20
+        }
+      },
+      "review_point": {
+        "point": "逾期30天可解除合同并索赔保证金3倍违约金",
+        "source_clause_id": "clause_0021",
+        "legal_query": "合同约定保证金三倍作为违约金是否有效",
+        "query_variants": [
+          "保证金 违约金 并存",
+          "定金罚则 保证金"
+        ],
+        "concept_tag": "违约金"
+      },
+      "risk_result": {
+        "clause_id": "clause_0021",
+        "concept_tag": "违约金",
+        "legal_query": "合同约定保证金三倍作为违约金是否有效",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "LOW",
+          "category": "违约金过高风险",
+          "summary": "约定乙方逾期达30天未付清时，甲方有权要求合同保证金的3倍作为违约金，该违约金可能因过分高于造成的损失而被法院或仲裁机构调减。"
+        },
+        "analysis": {
+          "facts": [
+            "合同为租赁合同，约定乙方逾期支付租金达30天未付清时，甲方有权单方解除合同并主张合同保证金的3倍作为违约金。"
+          ],
+          "reasoning": [
+            "合同约定将保证金的三倍作为违约金，属于当事人约定的违约金条款。根据《民法典》第五百八十五条，当事人可以约定违约金，但约定的违约金过分高于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以适当减少。该约定本身有效，但若三倍保证金数额显著高于因乙方违约给甲方造成的实际损失，则可能被调减，存在无法完全执行的风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百八十五条",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定了违约金的约定和调整规则，用于判断保证金三倍作为违约金的有效性及可能被调整的风险。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "建议将“合同保证金的3倍金额作为违约金”修改为与实际损失相当的违约金计算方式或约定合理数额，避免因过高而被调减；或明确该违约金为预定的损害赔偿总额且不超过实际损失的130%等合理上限。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第五百八十五条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "LOW",
+        "category": "违约金过高风险",
+        "summary": "约定乙方逾期达30天未付清时，甲方有权要求合同保证金的3倍作为违约金，该违约金可能因过分高于造成的损失而被法院或仲裁机构调减。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0022",
+        "text": "《租赁合同》（格式合同） | 第六条 违约责任 | 第2款 | 2、在租赁期限内，乙方应按相关规定标准按时足额缴交包括但不限\n于水费、电费、物业费、卫生费、燃气费、网络、广电、电信等费用，如\n因乙方未按时足额缴交导致相关部门或单位向甲方催款的，则甲方有权单\n方解除本合同，并有权没收履约保证金，同时，有权就代垫费用及尚欠租\n金等费用向乙方追索。",
+        "article_no": "第六条",
+        "article_title": "违约责任",
+        "clause_no": "第2款",
+        "raw_content": "2、在租赁期限内，乙方应按相关规定标准按时足额缴交包括但不限\n于水费、电费、物业费、卫生费、燃气费、网络、广电、电信等费用，如\n因乙方未按时足额缴交导致相关部门或单位向甲方催款的，则甲方有权单\n方解除本合同，并有权没收履约保证金，同时，有权就代垫费用及尚欠租\n金等费用向乙方追索。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第六条",
+          "article_title": "违约责任",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 101,
+          "clause_index": 21
+        }
+      },
+      "review_point": {
+        "point": "乙方欠缴杂费导致甲方被催款可解除合同并没收保证金",
+        "source_clause_id": "clause_0022",
+        "legal_query": "承租人欠缴水电费出租人能否解除合同并没收保证金",
+        "query_variants": [
+          "欠缴费用 合同解除",
+          "履约保证金 没收条件"
+        ],
+        "concept_tag": "单方解除权"
+      },
+      "risk_result": {
+        "clause_id": "clause_0022",
+        "concept_tag": "单方解除权",
+        "legal_query": "承租人欠缴水电费出租人能否解除合同并没收保证金",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "ANALOGY",
+        "risk": {
+          "level": "MEDIUM",
+          "category": "保证金没收条件不当",
+          "summary": "约定“相关部门催款即可解除合同并没收履约保证金”，其中解除权依约定有效，但没收保证金以轻微违约为条件，有违定金罚则中须致使合同目的不能实现的限制，存在被司法调整的风险。"
+        },
+        "analysis": {
+          "facts": [
+            "承租人未按时足额缴交水电等费用，导致相关部门向出租人催款，出租人可单方解除合同；",
+            "出租人可同时没收履约保证金，且仍可追索代垫费用及欠付租金。"
+          ],
+          "reasoning": [
+            "第五百六十二条允许当事人约定解除事由，合同约定未缴费致催款作为解除条件，该解除权约定有效；",
+            "没收履约保证金实质上是以金钱担保履约，类推适用定金规则（第五百八十七条），须以违约致使合同目的不能实现为前提；欠缴水电费被催款一般不构成租赁合同目的无法实现，故约定无条件没收保证金超出法定限度，存在被认定为无效或需调整的风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百六十二条",
+            "relevance": "DIRECT",
+            "reason": "直接规定当事人可约定解除事由，解除权事由发生时即可解除合同，支持解除权约定有效。"
+          },
+          {
+            "article": "第五百八十七条",
+            "relevance": "SUPPORTING",
+            "reason": "定金罚则以根本违约为前提，履约保证金功能类似，类推适用时要求违约须致使合同目的不能实现，本案欠缴费被催款通常不构成根本违约，故没收约定存有风险。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除“没收履约保证金”表述，修改为“甲方有权从履约保证金中扣除乙方违约所造成的实际损失，剩余部分应于合同终止后无息退还乙方”。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [
+          "第五百六十二条",
+          "第五百八十七条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0022",
+        "concept_tag": "单方解除权",
+        "legal_query": "承租人欠缴水电费出租人能否解除合同并没收保证金",
+        "original_status": "RISK_FOUND",
+        "verdict": "AFFIRMED",
+        "review_notes": "履约保证金没收与定金罚则功能类似，类推适用第五百八十七条具备结构相通性，不存在实质冲突，原类推判断有效。",
+        "analogy_validity": "VALID",
+        "fallback_attempted": false,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "RISK_FOUND",
+        "final_risk": {
+          "level": "MEDIUM",
+          "category": "保证金没收条件不当",
+          "summary": "约定“相关部门催款即可解除合同并没收履约保证金”，其中解除权依约定有效，但没收保证金以轻微违约为条件，有违定金罚则中须致使合同目的不能实现的限制，存在被司法调整的风险。"
+        }
+      },
+      "review_required": true,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "MEDIUM",
+        "category": "保证金没收条件不当",
+        "summary": "约定“相关部门催款即可解除合同并没收履约保证金”，其中解除权依约定有效，但没收保证金以轻微违约为条件，有违定金罚则中须致使合同目的不能实现的限制，存在被司法调整的风险。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0023",
+        "text": "《租赁合同》（格式合同） | 第六条 违约责任 | 第3款 | 3、因属于前承租人的原因导致甲方不能及时交付房屋时，不属甲方\n违约，但乙方有权按甲方迟延交付房屋的天数扣减相应的租金。",
+        "article_no": "第六条",
+        "article_title": "违约责任",
+        "clause_no": "第3款",
+        "raw_content": "3、因属于前承租人的原因导致甲方不能及时交付房屋时，不属甲方\n违约，但乙方有权按甲方迟延交付房屋的天数扣减相应的租金。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第六条",
+          "article_title": "违约责任",
+          "clause_no": "第3款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 102,
+          "clause_index": 22
+        }
+      },
+      "review_point": {
+        "point": "前承租人原因迟延交付房屋不属甲方违约",
+        "source_clause_id": "clause_0023",
+        "legal_query": "因第三人原因迟延交付房屋是否构成出租人违约",
+        "query_variants": [
+          "第三人原因 违约责任",
+          "迟延交付 免责条款"
+        ],
+        "concept_tag": "免责条款"
+      },
+      "risk_result": {
+        "clause_id": "clause_0023",
+        "concept_tag": "免责条款",
+        "legal_query": "因第三人原因迟延交付房屋是否构成出租人违约",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "HIGH",
+          "category": "违法免责条款",
+          "summary": "合同约定因前承租人原因导致迟延交付房屋不属甲方违约，免除了出租人因第三人原因造成违约的法定责任，与《民法典》第五百九十三条的强制性规定相冲突，该免责约定无效。"
+        },
+        "analysis": {
+          "facts": [
+            "合同第六条第3款约定：“因属于前承租人的原因导致甲方不能及时交付房屋时，不属甲方违约，但乙方有权按甲方迟延交付房屋的天数扣减相应的租金。”"
+          ],
+          "reasoning": [
+            "该约定明确将因第三人（前承租人）原因导致的迟延交付排除在出租人违约之外，仅赋予承租人扣减租金的权利。",
+            "《民法典》第五百九十三条规定：“当事人一方因第三人的原因造成违约的，应当依法向对方承担违约责任。”本条确立了因第三人原因导致违约不免责的基本规则。",
+            "因此，出租人因前承租人原因不能按时交付房屋，仍构成违约，应依法承担违约责任。合同约定‘不属甲方违约’直接免除了法定违约责任，与强制性规定冲突，该免责条款无效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "中华人民共和国民法典 第五百九十三条 当事人一方因第三人的原因造成违约的，应当依法向对方承担违约责任。当事人一方和第三人之间的纠纷，依照法律规定或者按照约定处理。",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定因第三人原因造成违约不免责，与合同约定相悖，足以支持风险结论。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除“不属甲方违约”的免责表述，并明确出租人因前承租人原因导致迟延交付仍应依法承担违约责任；可保留承租人有权按迟延天数扣减租金，但应注明该扣减不影响承租人主张其他违约损害赔偿的权利。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第五百九十三条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "违法免责条款",
+        "summary": "合同约定因前承租人原因导致迟延交付房屋不属甲方违约，免除了出租人因第三人原因造成违约的法定责任，与《民法典》第五百九十三条的强制性规定相冲突，该免责约定无效。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0025",
+        "text": "《租赁合同》（格式合同） | 第七条 免责条件 | 第2款 | 2、乙方在租赁期间必须遵守国家的相关法律、法规，遵守甲方的相\n关的管理制度，负责各自的治安、防火安全等安全工作责任，做好门前\"\n三包”事宜，做好外来人口的申报事项，处理好邻里关系，由乙方引起的\n一切不安全事故所造成的损失(含给甲方及相邻租户造成的损失)均由乙\n方承担负责赔偿，甲方不负任何连带的责任，且因此而引起的甲方其他权\n益的损失甲方均有权追回。",
+        "article_no": "第七条",
+        "article_title": "免责条件",
+        "clause_no": "第2款",
+        "raw_content": "2、乙方在租赁期间必须遵守国家的相关法律、法规，遵守甲方的相\n关的管理制度，负责各自的治安、防火安全等安全工作责任，做好门前\"\n三包”事宜，做好外来人口的申报事项，处理好邻里关系，由乙方引起的\n一切不安全事故所造成的损失(含给甲方及相邻租户造成的损失)均由乙\n方承担负责赔偿，甲方不负任何连带的责任，且因此而引起的甲方其他权\n益的损失甲方均有权追回。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第七条",
+          "article_title": "免责条件",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 112,
+          "clause_index": 24
+        }
+      },
+      "review_point": {
+        "point": "乙方承担一切安全事故损失，甲方不负连带责任",
+        "source_clause_id": "clause_0025",
+        "legal_query": "租赁合同中出租人能否通过约定免除对承租人安全事故的连带责任",
+        "query_variants": [
+          "安全保障义务 免责条款效力",
+          "出租人 承租人 安全事故 责任划分"
+        ],
+        "concept_tag": "免责条款"
+      },
+      "risk_result": {
+        "clause_id": "clause_0025",
+        "concept_tag": "免责条款",
+        "legal_query": "租赁合同中出租人能否通过约定免除对承租人安全事故的连带责任",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "HIGH",
+          "category": "免责条款无效风险",
+          "summary": "合同约定‘由乙方引起的一切不安全事故所造成的损失…甲方不负任何连带的责任’，因未区分损失类型且完全免除出租人可能依法应承担的连带责任，违反民法典第五百零六条、第四百九十七条的强制性规定，存在被认定无效的较高风险。"
+        },
+        "analysis": {
+          "facts": [
+            "合同为格式条款。",
+            "约定‘由乙方引起的一切不安全事故所造成的损失(含给甲方及相邻租户造成的损失)均由乙方承担负责赔偿，甲方不负任何连带的责任’。",
+            "该约定未限制损失类型（人身损害或财产损失），也未限定过错形态（故意、重大过失等）。"
+          ],
+          "reasoning": [
+            "合同约定免除出租人就乙方引起安全事故所生损失的一切连带责任，覆盖人身损害。而民法典第五百零六条第一项明确规定，免除造成对方人身损害责任的条款无效。因此，该免责条款至少在人身损害范围内无效。",
+            "该合同为格式合同，其免责条款不合理地免除了出租人作为经营场所管理者依法应承担的安全保障义务等法定责任（参见民法典第一千一百九十八条），依据民法典第四百九十七条第二项，提供格式条款一方不合理地免除其责任的条款无效。",
+            "结合上述两条直接规定，合同约定因违反强制性规定而存在明显无效情形，出租人不能通过此类约定彻底免除对承租人安全事故的法定连带责任。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百零六条",
+            "relevance": "DIRECT",
+            "reason": "该条规定造成对方人身损害的免责条款无效，直接判定案涉不分损失类型一律免除人身损害连带责任的约定部分无效。"
+          },
+          {
+            "article": "第四百九十七条",
+            "relevance": "DIRECT",
+            "reason": "该条规定格式条款不合理地免除提供方责任的无效，直接适用于本合同作为格式合同免除出租人法定连带责任的情形。"
+          },
+          {
+            "article": "第一千一百九十八条",
+            "relevance": "SUPPORTING",
+            "reason": "该条规定经营场所经营者未尽安全保障义务应承担侵权责任，支持出租人可能对安全事故承担法定责任，其完全免除连带责任的约定与法定义务相悖。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除‘甲方不负任何连带的责任’的概括免责表述；将免责范围限缩为‘因乙方过错引发的安全事故中，如甲方已尽到法定安全保障等义务，则甲方仅对自身过错导致的损失负责，不承担连带责任’，且不得包含造成对方人身损害的免责内容。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第五百零六条",
+          "第四百九十七条",
+          "第一千一百九十八条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "免责条款无效风险",
+        "summary": "合同约定‘由乙方引起的一切不安全事故所造成的损失…甲方不负任何连带的责任’，因未区分损失类型且完全免除出租人可能依法应承担的连带责任，违反民法典第五百零六条、第四百九十七条的强制性规定，存在被认定无效的较高风险。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0026",
+        "text": "《租赁合同》（格式合同） | 第七条 免责条件 | 第3款 | 3、若因甲乙双方不可抗力因素，甲方应积极配合协助乙方解决处理,\n但由此造成的损失由乙方自行负责。任何一方由于不可抗拒自然灾害致本\n合同无法继续履行合同的，应在不可抗力事件结束后 3 日内书面向对方通\n报，并尽最大努力予以补救，减轻可能给对方造成的损失,且在 15 日内取\n得有关机构的不可抗力证明提交给对方，双方互不承担责任。若无法继续\n履行合同双方按实结算租金。",
+        "article_no": "第七条",
+        "article_title": "免责条件",
+        "clause_no": "第3款",
+        "raw_content": "3、若因甲乙双方不可抗力因素，甲方应积极配合协助乙方解决处理,\n但由此造成的损失由乙方自行负责。任何一方由于不可抗拒自然灾害致本\n合同无法继续履行合同的，应在不可抗力事件结束后 3 日内书面向对方通\n报，并尽最大努力予以补救，减轻可能给对方造成的损失,且在 15 日内取\n得有关机构的不可抗力证明提交给对方，双方互不承担责任。若无法继续\n履行合同双方按实结算租金。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第七条",
+          "article_title": "免责条件",
+          "clause_no": "第3款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 118,
+          "clause_index": 25
+        }
+      },
+      "review_point": {
+        "point": "不可抗力造成的损失由乙方自行负责",
+        "source_clause_id": "clause_0026",
+        "legal_query": "租赁合同中约定不可抗力损失由承租人承担是否有效",
+        "query_variants": [
+          "不可抗力 风险负担 约定",
+          "不可抗力 损失承担 合同条款效力"
+        ],
+        "concept_tag": "不可抗力"
+      },
+      "risk_result": {
+        "clause_id": "clause_0026",
+        "concept_tag": "不可抗力",
+        "legal_query": "租赁合同中约定不可抗力损失由承租人承担是否有效",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "HIGH",
+          "category": "不可抗力损失分配约定无效",
+          "summary": "合同约定“若因不可抗力因素……由此造成的损失由乙方自行负责”，将不可抗力导致的全部损失转由承租人承担，违反不可抗力免责的强制性规定。"
+        },
+        "analysis": {
+          "facts": [
+            "合同为格式租赁合同，约定“若因甲乙双方不可抗力因素，甲方应积极配合协助乙方解决处理,但由此造成的损失由乙方自行负责。”"
+          ],
+          "reasoning": [
+            "该约定将不可抗力造成的损失完全分配给承租人，排除了出租人因不可抗力而本应承担的责任。",
+            "根据《民法典》第180条，因不可抗力不能履行民事义务的，不承担民事责任；第590条规定因不可抗力不能履行合同的，部分或全部免除责任。这两条确立了不可抗力作为法定免责事由，不允许当事人通过约定预先排除或转移给一边倒的损失承担，否则将导致免责条款无效。",
+            "该约定使承租人独自承受不可抗力造成的全部损失，明显与上述强制性规定相悖，属于无效条款。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第一百八十条",
+            "relevance": "DIRECT",
+            "reason": "该条规定因不可抗力不能履行民事义务的，不承担民事责任，明确了不可抗力为法定免责事由，禁止将损失全部转由一方承担。"
+          },
+          {
+            "article": "第五百九十条",
+            "relevance": "DIRECT",
+            "reason": "该条规定因不可抗力不能履行合同的，根据影响部分或全部免除责任，进一步明确了不可抗力情形下损失的分配原则，与合同约定直接冲突。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "删除“但由此造成的损失由乙方自行负责”的表述，修改为双方因不可抗力各自承担己方损失，或根据不可抗力影响合理分担损失。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第一百八十条",
+          "第五百九十条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "HIGH",
+        "category": "不可抗力损失分配约定无效",
+        "summary": "合同约定“若因不可抗力因素……由此造成的损失由乙方自行负责”，将不可抗力导致的全部损失转由承租人承担，违反不可抗力免责的强制性规定。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0027",
+        "text": "《租赁合同》（格式合同） | 第七条 免责条件 | 第4款 | 4、如因甲方上级主管部门原因、政策原因，甲方需提前终止本合同\n收回出租房屋的，甲方应提前一个月通知乙方，乙方应无条件同意，且甲\n方不给予乙方任何补偿，甲方退还履约保证金，双方租金据实结算。如乙\n方要提前退租，需提前一个月向甲方提出书面申请，待甲方同意后方可退\n还未履约的租金及保证金，否则将视为违约，保证金将不予退还。",
+        "article_no": "第七条",
+        "article_title": "免责条件",
+        "clause_no": "第4款",
+        "raw_content": "4、如因甲方上级主管部门原因、政策原因，甲方需提前终止本合同\n收回出租房屋的，甲方应提前一个月通知乙方，乙方应无条件同意，且甲\n方不给予乙方任何补偿，甲方退还履约保证金，双方租金据实结算。如乙\n方要提前退租，需提前一个月向甲方提出书面申请，待甲方同意后方可退\n还未履约的租金及保证金，否则将视为违约，保证金将不予退还。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第七条",
+          "article_title": "免责条件",
+          "clause_no": "第4款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 119,
+          "clause_index": 26
+        }
+      },
+      "review_point": {
+        "point": "因甲方上级主管部门或政策原因提前解约不补偿",
+        "source_clause_id": "clause_0027",
+        "legal_query": "出租人因政策原因提前解除租赁合同是否需补偿承租人",
+        "query_variants": [
+          "政策原因 提前解约 补偿",
+          "出租人单方解除权 补偿义务"
+        ],
+        "concept_tag": "单方解除权"
+      },
+      "risk_result": {
+        "clause_id": "clause_0027",
+        "concept_tag": "单方解除权",
+        "legal_query": "出租人因政策原因提前解除租赁合同是否需补偿承租人",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "PRINCIPLE",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定因政策原因甲方可提前终止合同，提前一个月通知，乙方无条件同意，且甲方不给予任何补偿。"
+          ],
+          "reasoning": [
+            "合同系双方自愿订立，根据民法典第5条自愿原则，当事人有权约定合同解除事由及解除后的责任承担。现行法律未禁止当事人在非违约解除情形中事先约定免除补偿义务，该约定不违反强制性规定，应属有效。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五条",
+            "relevance": "SUPPORTING",
+            "reason": "自愿原则允许当事人自主决定合同权利义务，包括约定解除事由及解除后不承担补偿责任。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "MEDIUM",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0027",
+        "concept_tag": "单方解除权",
+        "legal_query": "出租人因政策原因提前解除租赁合同是否需补偿承租人",
+        "original_status": "NO_RISK",
+        "verdict": "AFFIRMED",
+        "review_notes": "合同自愿原则允许当事人约定解除事由及责任承担，现行法律未禁止当事人在非违约解除中事先约定免除补偿义务，原理适用正确。",
+        "analogy_validity": "VALID",
+        "fallback_attempted": false,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": false,
+        "external_search_sources": [],
+        "final_status": "NO_RISK",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0027",
+        "text": "《租赁合同》（格式合同） | 第七条 免责条件 | 第4款 | 4、如因甲方上级主管部门原因、政策原因，甲方需提前终止本合同\n收回出租房屋的，甲方应提前一个月通知乙方，乙方应无条件同意，且甲\n方不给予乙方任何补偿，甲方退还履约保证金，双方租金据实结算。如乙\n方要提前退租，需提前一个月向甲方提出书面申请，待甲方同意后方可退\n还未履约的租金及保证金，否则将视为违约，保证金将不予退还。",
+        "article_no": "第七条",
+        "article_title": "免责条件",
+        "clause_no": "第4款",
+        "raw_content": "4、如因甲方上级主管部门原因、政策原因，甲方需提前终止本合同\n收回出租房屋的，甲方应提前一个月通知乙方，乙方应无条件同意，且甲\n方不给予乙方任何补偿，甲方退还履约保证金，双方租金据实结算。如乙\n方要提前退租，需提前一个月向甲方提出书面申请，待甲方同意后方可退\n还未履约的租金及保证金，否则将视为违约，保证金将不予退还。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第七条",
+          "article_title": "免责条件",
+          "clause_no": "第4款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 119,
+          "clause_index": 26
+        }
+      },
+      "review_point": {
+        "point": "乙方提前退租需甲方同意，否则保证金不退",
+        "source_clause_id": "clause_0027",
+        "legal_query": "租赁合同中约定承租人提前退租需出租人同意且保证金不退是否有效",
+        "query_variants": [
+          "提前退租 保证金 没收",
+          "承租人单方解除 违约金 保证金"
+        ],
+        "concept_tag": "违约金"
+      },
+      "risk_result": {
+        "clause_id": "clause_0027",
+        "concept_tag": "违约金",
+        "legal_query": "租赁合同中约定承租人提前退租需出租人同意且保证金不退是否有效",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "MEDIUM",
+          "category": "违约金过高可能被调整",
+          "summary": "约定提前退租保证金不退属于违约金条款，若没收的保证金过分高于出租人实际损失，可能被法院调整减少。"
+        },
+        "analysis": {
+          "facts": [
+            "合同约定承租人提前退租需提前一个月申请，经出租人同意后方可退还保证金；否则视为违约，保证金不予退还。"
+          ],
+          "reasoning": [
+            "承租人提前退租构成违约，出租人有权要求其承担违约责任。",
+            "保证金不予退还实质是预定的违约赔偿，性质上属于违约金。",
+            "根据《民法典》第五百八十五条，当事人可以约定违约金，但约定的违约金过分高于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以适当减少。",
+            "因此该约定有效，但若没收的保证金数额明显超过出租人的实际损失，存在被法院调低的风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百八十五条",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定了违约金的约定及调整规则，适用于本案中保证金不退的违约金性质条款，支持存在被调整风险这一结论。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "将保证金不退修改为与实际损失挂钩的合理违约金计算方式，例如约定按日租金倍数计算空置损失，避免被认定为过高。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第五百八十五条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "MEDIUM",
+        "category": "违约金过高可能被调整",
+        "summary": "约定提前退租保证金不退属于违约金条款，若没收的保证金过分高于出租人实际损失，可能被法院调整减少。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0028",
+        "text": "《租赁合同》（格式合同） | 第八条 争议解决 | 第1款 | 1、在本合同的履行过程中如发生争议，由甲、乙双方协商解决；协\n商不成，由房屋所在地人民法院管辖。",
+        "article_no": "第八条",
+        "article_title": "争议解决",
+        "clause_no": "第1款",
+        "raw_content": "1、在本合同的履行过程中如发生争议，由甲、乙双方协商解决；协\n商不成，由房屋所在地人民法院管辖。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第八条",
+          "article_title": "争议解决",
+          "clause_no": "第1款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 126,
+          "clause_index": 27
+        }
+      },
+      "review_point": {
+        "point": "管辖法院约定为房屋所在地",
+        "source_clause_id": "clause_0028",
+        "legal_query": "房屋租赁合同约定由房屋所在地法院管辖是否有效",
+        "query_variants": [
+          "不动产专属管辖",
+          "协议管辖效力"
+        ],
+        "concept_tag": "管辖条款"
+      },
+      "risk_result": {
+        "clause_id": "clause_0028",
+        "concept_tag": "管辖条款",
+        "legal_query": "房屋租赁合同约定由房屋所在地法院管辖是否有效",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "现有法条均为民法典实体法规定，未涉及协议管辖或专属管辖规则，无法判断该管辖约定是否有效。",
+        "reasoning_basis": null,
+        "risk": null,
+        "analysis": null,
+        "evidence": [],
+        "suggestion": {
+          "action": "MANUAL_REVIEW",
+          "content": "扩大相关法律依据检索范围，或交由人工复核。"
+        },
+        "evidence_strength": "LOW",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": {
+        "clause_id": "clause_0028",
+        "concept_tag": "管辖条款",
+        "legal_query": "房屋租赁合同约定由房屋所在地法院管辖是否有效",
+        "original_status": "INSUFFICIENT_EVIDENCE",
+        "verdict": "RESOLVED_BY_EXTERNAL_SEARCH",
+        "review_notes": "根据《最高人民法院关于适用〈中华人民共和国民事诉讼法〉的解释》第二十八条，房屋租赁合同纠纷按照不动产纠纷确定管辖，由房屋所在地法院专属管辖。本案约定管辖法院与专属管辖法院一致，约定有效，不存在风险。",
+        "analogy_validity": null,
+        "fallback_attempted": true,
+        "fallback_new_articles": [],
+        "requires_external_search": false,
+        "external_search_attempted": true,
+        "external_search_sources": [
+          "https://cicc.court.gov.cn/html/1/218/62/84/12829.html",
+          "https://www.sdcourt.gov.cn/wfzy/442541/442474/13598657/index.html",
+          "http://gongbao.court.gov.cn/Details/63ff48da6a9792f8ad1cb65a8b99d1.html",
+          "https://www.gzcourt.gov.cn/upfile/File/202305/30/20360460.pdf",
+          "https://www.court.gov.cn/zixun/xiangqing/452221.html"
+        ],
+        "final_status": "NO_RISK",
+        "final_risk": null
+      },
+      "review_required": true,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0029",
+        "text": "《租赁合同》（格式合同） | 第八条 争议解决 | 第2款 | 2、甲、乙双方保证确认，在本合同中所提供的地址、联系电话、邮\n箱号码均真实、合法、有效；若甲、乙方需向对方发出任何书面文件，均\n以各方在本合同中提供的地址、联系电话及邮箱号码或本合同租赁房屋的\n地址发出，并以发出文件的次日视为收到文件的时间；租赁期间，任何一\n方的联系地址、电话、邮箱号码发生变动的，应及时书面通知对方签收确\n认，否则应承担相应责任。",
+        "article_no": "第八条",
+        "article_title": "争议解决",
+        "clause_no": "第2款",
+        "raw_content": "2、甲、乙双方保证确认，在本合同中所提供的地址、联系电话、邮\n箱号码均真实、合法、有效；若甲、乙方需向对方发出任何书面文件，均\n以各方在本合同中提供的地址、联系电话及邮箱号码或本合同租赁房屋的\n地址发出，并以发出文件的次日视为收到文件的时间；租赁期间，任何一\n方的联系地址、电话、邮箱号码发生变动的，应及时书面通知对方签收确\n认，否则应承担相应责任。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第八条",
+          "article_title": "争议解决",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 127,
+          "clause_index": 28
+        }
+      },
+      "review_point": {
+        "point": "书面文件以发出次日视为收到",
+        "source_clause_id": "clause_0029",
+        "legal_query": "合同约定书面文件发出次日视为收到是否有效",
+        "query_variants": [
+          "送达条款效力",
+          "视为送达条件"
+        ],
+        "concept_tag": "送达条款"
+      },
+      "risk_result": {
+        "clause_id": "clause_0029",
+        "concept_tag": "送达条款",
+        "legal_query": "合同约定书面文件发出次日视为收到是否有效",
+        "status": "RISK_FOUND",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": {
+          "level": "MEDIUM",
+          "category": "意思表示生效时间冲突",
+          "summary": "合同约定书面文件发出次日视为收到，与民法典第137条规定的非对话意思表示到达生效规则冲突，存在被认定无效的风险。"
+        },
+        "analysis": {
+          "facts": [
+            "合同约定，任何书面文件以合同提供的地址或租赁房屋地址发出，以发出文件的次日视为收到文件的时间。",
+            "合同未限定文件类型，包括各类书面通知。"
+          ],
+          "reasoning": [
+            "民法典第137条第2款规定，以非对话方式作出的意思表示，到达相对人时生效；该条仅对数据电文形式允许当事人另行约定生效时间，对普通书面文件未设置例外。",
+            "合同约定将发出次日即视为收到，提前了意思表示的生效时点，实质上排除了相对人实际知悉的可能，与法条确立的到达主义原则相抵触。",
+            "该约定缺乏明确的法律授权，在现行法下存在被认定无效的风险，尤其可能损害接收方的程序性权利。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第一百三十七条",
+            "relevance": "DIRECT",
+            "reason": "该条直接规定了非对话方式意思表示的生效时间采用到达主义，是判断“发出次日视为收到”约定效力的核心依据。"
+          }
+        ],
+        "suggestion": {
+          "action": "MODIFY",
+          "content": "将“以发出文件的次日视为收到文件的时间”修改为“以文件实际送达对方地址并签收之日为收到时间”，或删除该视为送达条款，避免与法定到达生效规则冲突。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [
+          "第一百三十七条"
+        ],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "RISK_FOUND",
+      "final_risk": {
+        "level": "MEDIUM",
+        "category": "意思表示生效时间冲突",
+        "summary": "合同约定书面文件发出次日视为收到，与民法典第137条规定的非对话意思表示到达生效规则冲突，存在被认定无效的风险。"
+      }
+    },
+    {
+      "clause": {
+        "clause_id": "clause_0029",
+        "text": "《租赁合同》（格式合同） | 第八条 争议解决 | 第2款 | 2、甲、乙双方保证确认，在本合同中所提供的地址、联系电话、邮\n箱号码均真实、合法、有效；若甲、乙方需向对方发出任何书面文件，均\n以各方在本合同中提供的地址、联系电话及邮箱号码或本合同租赁房屋的\n地址发出，并以发出文件的次日视为收到文件的时间；租赁期间，任何一\n方的联系地址、电话、邮箱号码发生变动的，应及时书面通知对方签收确\n认，否则应承担相应责任。",
+        "article_no": "第八条",
+        "article_title": "争议解决",
+        "clause_no": "第2款",
+        "raw_content": "2、甲、乙双方保证确认，在本合同中所提供的地址、联系电话、邮\n箱号码均真实、合法、有效；若甲、乙方需向对方发出任何书面文件，均\n以各方在本合同中提供的地址、联系电话及邮箱号码或本合同租赁房屋的\n地址发出，并以发出文件的次日视为收到文件的时间；租赁期间，任何一\n方的联系地址、电话、邮箱号码发生变动的，应及时书面通知对方签收确\n认，否则应承担相应责任。",
+        "metadata": {
+          "doc_name": "《租赁合同》（格式合同）",
+          "article_no": "第八条",
+          "article_title": "争议解决",
+          "clause_no": "第2款",
+          "page_num": 1,
+          "bbox": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source_region_id": 127,
+          "clause_index": 28
+        }
+      },
+      "review_point": {
+        "point": "未及时通知变更地址需承担相应责任",
+        "source_clause_id": "clause_0029",
+        "legal_query": "未及时通知地址变更应承担何种法律责任",
+        "query_variants": [
+          "通知义务违反后果",
+          "地址变更责任"
+        ],
+        "concept_tag": "通知义务"
+      },
+      "risk_result": {
+        "clause_id": "clause_0029",
+        "concept_tag": "通知义务",
+        "legal_query": "未及时通知地址变更应承担何种法律责任",
+        "status": "NO_RISK",
+        "reason": null,
+        "reasoning_basis": "DIRECT",
+        "risk": null,
+        "analysis": {
+          "facts": [
+            "合同约定任何一方联系地址、电话、邮箱号码发生变动，应及时书面通知对方签收确认，否则应承担相应责任。"
+          ],
+          "reasoning": [
+            "合同约定地址变更后应及时书面通知，未通知则“承担相应责任”，该约定未排除或限制法定违约责任；根据第五百七十七条，当事人不履行合同义务或履行不符合约定，应承担违约责任；第五百二十九条也表明变更住所未通知可能导致对方中止履行或提存，佐证了地址变更通知的重要性。因此，该约定与法律规定一致，未发现风险。"
+          ]
+        },
+        "evidence": [
+          {
+            "article": "第五百七十七条",
+            "relevance": "DIRECT",
+            "reason": "直接规定违约方应承担继续履行、赔偿损失等违约责任，为未履行通知义务的法律后果提供明确依据。"
+          },
+          {
+            "article": "第五百二十九条",
+            "relevance": "SUPPORTING",
+            "reason": "规定债权人变更住所未通知债务人时, 债务人可中止履行或提存, 说明地址变更通知缺失可能产生法律上的不利后果, 支持通知义务的重要性。"
+          }
+        ],
+        "suggestion": {
+          "action": "KEEP",
+          "content": "当前条款在本审查点下可保留。"
+        },
+        "evidence_strength": "HIGH",
+        "used_articles": [],
+        "unused_articles": []
+      },
+      "review_result": null,
+      "review_required": false,
+      "final_status": "NO_RISK",
+      "final_risk": null
+    }
+  ]
+}

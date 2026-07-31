@@ -1,0 +1,94 @@
+{
+  "eval_version": "1.0",
+  "generated_at": "2026-07-30T15:42:09+08:00",
+  "gold_file": "D:\\c++项目\\compliance_check\\backend\\eval\\labeled_cases\\contracts_gold.json",
+  "report_evaluations": [
+    {
+      "doc_id": "lease_template",
+      "file_name": "《租赁合同》（格式合同）.pdf",
+      "report_generated_at": "2026-07-30T14:12:55+08:00",
+      "metrics": {
+        "case_count": 18,
+        "predicted_review_point_count": 34,
+        "matched_case_count": 18,
+        "reference_point_recall": 1.0,
+        "review_point_precision": null,
+        "review_point_f1": null,
+        "precision_note": "当前 gold 是核心审查点抽样而非穷尽清单；未匹配的模型审查点不能直接视为假阳性，因此不计算 precision/F1。",
+        "coverage": 1.0,
+        "strict_status_accuracy": 0.6667,
+        "acceptable_status_accuracy": 0.7778,
+        "strict_status_macro_f1": 0.6465,
+        "strict_status_per_class": {
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "support": 1
+          },
+          "NO_RISK": {
+            "precision": 0.4286,
+            "recall": 0.75,
+            "f1": 0.5455,
+            "support": 4
+          },
+          "RISK_FOUND": {
+            "precision": 0.8889,
+            "recall": 0.6154,
+            "f1": 0.7273,
+            "support": 13
+          }
+        },
+        "article_accuracy": 0.75,
+        "action_accuracy": 0.6667,
+        "forbidden_article_case_count": 2,
+        "forbidden_article_case_rate": 0.1111
+      },
+      "confusion_matrix": {
+        "INSUFFICIENT_EVIDENCE": {
+          "INSUFFICIENT_EVIDENCE": 1
+        },
+        "NO_RISK": {
+          "NO_RISK": 3,
+          "RISK_FOUND": 1
+        },
+        "RISK_FOUND": {
+          "NO_RISK": 4,
+          "RISK_FOUND": 8,
+          "INSUFFICIENT_EVIDENCE": 1
+        }
+      },
+      "report_file": "D:\\c++项目\\compliance_check\\data\\results\\《租赁合同》（格式合同）_合规审查结果.json"
+    }
+  ],
+  "missing_reports": [],
+  "parser_evaluations": [
+    {
+      "doc_id": "lease_template",
+      "file_name": "《租赁合同》（格式合同）.pdf",
+      "passed": true,
+      "observed": {
+        "page_count": 6,
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "region_count": 58,
+        "article_count": 9,
+        "clause_count": 31,
+        "valid_bbox_ratio": 1.0
+      },
+      "checks": {
+        "page_count": true,
+        "region_count": true,
+        "article_count": true,
+        "clause_count": true,
+        "valid_bbox_ratio": true
+      }
+    }
+  ]
+}

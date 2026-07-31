@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="合同合规审查流水线本地测试页面">
+  <title>合同合规审查台</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <div class="eyebrow">COMPLIANCE REVIEW / TEST CONSOLE</div>
+      <h1>合同合规审查台</h1>
+      <p>查看 Agent 前后结论、完成轻量人工确认，并导出审查报告。</p>
+    </div>
+    <div class="header-mark" aria-hidden="true">审</div>
+  </header>
+
+  <main>
+    <section class="control-panel">
+      <div class="control-block">
+        <label for="contract-select">测试合同</label>
+        <div class="inline-control">
+          <select id="contract-select"></select>
+          <button id="run-button" class="button primary">运行审查</button>
+        </div>
+        <div class="option-row">
+          <label><input id="use-mineru" type="checkbox" checked> 尝试 MinerU</label>
+          <label><input id="use-web-search" type="checkbox" checked> 允许联网补证</label>
+          <label>
+            设备
+            <select id="device-select" class="small-select">
+              <option value="cuda">CUDA</option>
+              <option value="cpu">CPU</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="control-block">
+        <label for="report-select">已有结果</label>
+        <div class="inline-control">
+          <select id="report-select"></select>
+          <button id="load-button" class="button secondary">载入</button>
+        </div>
+        <div class="job-status-row">
+          <div id="job-status" class="job-status muted">尚未运行新任务</div>
+          <button id="resume-button" class="button small secondary hidden">
+            从检查点恢复
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="report-header" class="report-header hidden">
+      <div>
+        <div class="eyebrow">CURRENT REPORT</div>
+        <h2 id="report-title">审查结果</h2>
+        <div id="report-meta" class="muted"></div>
+      </div>
+      <div class="report-actions">
+        <a id="open-document" class="button ghost" target="_blank" rel="noopener">打开原合同</a>
+        <a id="export-json" class="button ghost">导出复核 JSON</a>
+        <a id="export-md" class="button ghost">导出 Markdown</a>
+        <a id="export-html" class="button primary" target="_blank" rel="noopener">打印 / 保存 PDF</a>
+      </div>
+    </section>
+
+    <section id="stats" class="stats hidden" aria-label="审查统计"></section>
+
+    <section id="workspace" class="workspace hidden">
+      <aside class="result-pane">
+        <div class="filters">
+          <input id="search-input" type="search" placeholder="搜索条款、审查点或法条">
+          <div id="status-filters" class="filter-row">
+            <button class="filter active" data-status="ALL">全部</button>
+            <button class="filter" data-status="RISK_FOUND">风险</button>
+            <button class="filter" data-status="NO_RISK">保留</button>
+            <button class="filter" data-status="INSUFFICIENT_EVIDENCE">待定</button>
+            <button class="filter" data-status="HUMAN_PENDING">未人工确认</button>
+          </div>
+        </div>
+        <div id="result-count" class="result-count muted"></div>
+        <div id="result-list" class="result-list"></div>
+      </aside>
+
+      <article id="detail-pane" class="detail-pane">
+        <div class="empty-state">
+          <div class="empty-icon">§</div>
+          <h3>选择一个审查点</h3>
+          <p>这里会显示条款原文、Agent 前后变化、法律依据和人工确认表单。</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

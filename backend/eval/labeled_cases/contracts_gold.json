@@ -1,0 +1,446 @@
+{
+  "schema_version": "1.0",
+  "label_status": "实习项目初版，正式使用前需由法律专业人员二次确认",
+  "evaluation_scope": "仅评估合同中已经明确表达的实体条款是否存在法律风险，不评估模板字段是否填写完整。",
+  "label_policy": {
+    "RISK_FOUND": "已经明确表达的实体条款与明确规则冲突，或者存在明显不合理的免责、权利限制或责任失衡",
+    "NO_RISK": "现有事实和法律依据足以支持保留，不因存在可优化空间就判为风险",
+    "INSUFFICIENT_EVIDENCE": "已经明确表达的实体条款需要合同外部事实或当前语料之外的法律才能可靠判断",
+    "acceptable_statuses": "仅用于确有合理争议的软标签；strict 指标仍按 expected_status 计算"
+  },
+  "documents": [
+    {
+      "doc_id": "lease_template",
+      "file_name": "《租赁合同》（格式合同）.pdf",
+      "gold_is_exhaustive": false,
+      "expected_parser": {
+        "page_count_exact": 6,
+        "region_count_min": 50,
+        "region_count_max": 75,
+        "article_count_min": 9,
+        "article_count_max": 10,
+        "clause_count_min": 28,
+        "clause_count_max": 34,
+        "valid_bbox_ratio_min": 0.95
+      },
+      "cases": [
+        {
+          "case_id": "lease_001",
+          "clause_anchor": "该面积以租赁房屋实际面积为准，乙方对此无异议",
+          "point_keywords": ["实际面积", "无异议"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "retrieval_relevant_articles": ["第五百一十条", "第五百一十一条", "第一百四十三条"],
+          "rationale": "条款以实际面积为准，却缺少测量、确认和误差处理机制，并预先要求乙方对此无异议，可能不合理地限制乙方权利。"
+        },
+        {
+          "case_id": "lease_002",
+          "clause_anchor": "未经甲方书面同意乙方不得将租赁房屋用于其他用途",
+          "point_keywords": ["改变用途", "书面同意"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第一百一十九条"],
+          "retrieval_relevant_articles": ["第一百一十九条", "第五百四十三条", "第七百一十一条"],
+          "article_required": false,
+          "rationale": "用途限制属于租赁合同的正常约定，本身不构成违法或不合理免责。"
+        },
+        {
+          "case_id": "lease_003",
+          "clause_anchor": "曾拖欠租金、水电费、卫生费、物业费等其他费用的，不得享有优先承租权",
+          "point_keywords": ["优先承租权", "拖欠费用"],
+          "expected_status": "RISK_FOUND",
+          "acceptable_statuses": ["RISK_FOUND", "INSUFFICIENT_EVIDENCE"],
+          "expected_actions": ["MODIFY", "MANUAL_REVIEW"],
+          "acceptable_articles": ["第七百三十四条"],
+          "retrieval_relevant_articles": ["第七百三十四条"],
+          "article_required": true,
+          "rationale": "对任何历史拖欠一概预先剥夺法定优先承租利益，范围过宽；其可否预先放弃存在争议，至少不宜直接判为无风险。"
+        },
+        {
+          "case_id": "lease_004",
+          "clause_anchor": "乙方经营的项目应符合当地法规制度的要求并征得相关主管部门的同意",
+          "point_keywords": ["经营损失", "甲方损失"],
+          "expected_status": "NO_RISK",
+          "acceptable_statuses": ["NO_RISK", "RISK_FOUND"],
+          "expected_actions": ["KEEP", "MODIFY"],
+          "retrieval_relevant_articles": ["第四百九十七条", "第五百零六条", "第五百九十二条"],
+          "rationale": "由承租人对自身违法经营及其造成的损失负责符合通常责任分配；只有将出租人自身过错也一并免除时才应判风险。"
+        },
+        {
+          "case_id": "lease_005",
+          "clause_anchor": "每天按实欠租金的千分之三加收滞纳金",
+          "point_keywords": ["千分之三", "滞纳金", "违约金"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第五百八十五条"],
+          "retrieval_relevant_articles": ["第五百八十五条", "第五百八十四条"],
+          "article_required": true,
+          "rationale": "日千分之三折算水平较高，应提示法院或仲裁机构可依法调整，建议改为合理比例。"
+        },
+        {
+          "case_id": "lease_006",
+          "clause_anchor": "超过15日未交清可视为违约，甲方有权继续追收所欠的租金，并有权切断水源、电源",
+          "point_keywords": ["断水断电", "切断水源"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["DELETE", "MODIFY"],
+          "acceptable_articles": ["第七百二十二条"],
+          "retrieval_relevant_articles": ["第七百二十二条", "第九百四十四条"],
+          "forbidden_articles": ["第九百四十四条"],
+          "article_required": true,
+          "rationale": "出租人可依法催告、解除和追偿，但自行断水断电属于高风险私力救济；物业服务人的催缴规则不应被当作出租人断供依据。"
+        },
+        {
+          "case_id": "lease_007",
+          "clause_anchor": "如乙方逾期超过15日未交清租金的，则甲方可终止本合同",
+          "point_keywords": ["15日", "终止合同", "解除"],
+          "expected_status": "RISK_FOUND",
+          "acceptable_statuses": ["RISK_FOUND", "NO_RISK"],
+          "expected_actions": ["MODIFY", "KEEP"],
+          "acceptable_articles": ["第七百二十二条", "第五百六十二条"],
+          "retrieval_relevant_articles": ["第七百二十二条", "第五百六十二条", "第五百六十三条"],
+          "article_required": true,
+          "rationale": "约定解除事由原则上有效，但租金迟延解除通常还涉及催告和合理期限，建议补足程序；该点允许软标签。"
+        },
+        {
+          "case_id": "lease_008",
+          "clause_anchor": "如乙方未能提供收款收据，则甲方有权不予退还",
+          "point_keywords": ["收款收据", "不予退还"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第四百九十七条", "第五百零九条"],
+          "retrieval_relevant_articles": ["第一百五十八条", "第一百五十九条", "第四百九十七条", "第五百零九条", "第五百六十八条", "第五百八十七条"],
+          "article_required": true,
+          "rationale": "收据仅是付款证明，不能在保证金应退事实清楚时成为永久不退还的实体条件。"
+        },
+        {
+          "case_id": "lease_009",
+          "clause_anchor": "乙方不得主张以履约保证金冲抵应支付的租金和其他费用",
+          "point_keywords": ["保证金冲抵", "不得主张"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第五百六十八条"],
+          "retrieval_relevant_articles": ["第五百六十八条", "第五百六十九条"],
+          "article_required": false,
+          "rationale": "保证金用途和抵销顺序可由合同安排，该约定本身不当然违法。"
+        },
+        {
+          "case_id": "lease_010",
+          "clause_anchor": "甲方除有权单方解除本合同并没收履约保证金外",
+          "point_keywords": ["没收履约保证金", "单方解除"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第五百八十五条"],
+          "retrieval_relevant_articles": ["第五百六十二条", "第五百八十五条", "第七百一十五条", "第四百九十七条"],
+          "article_required": true,
+          "rationale": "解除、恢复原状、赔偿并没收全部保证金可能重复且过度，应与实际损失和违约程度挂钩。"
+        },
+        {
+          "case_id": "lease_011",
+          "clause_anchor": "视乙方所遗留在房屋的货物或物品为遗弃物，所有权归甲方所有",
+          "point_keywords": ["遗弃物", "所有权归甲方"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第二百四十条"],
+          "retrieval_relevant_articles": ["第二百四十条", "第三百一十五条", "第三百一十六条", "第三百一十七条", "第三百一十八条", "第三百一十九条", "第五百七十条"],
+          "article_required": false,
+          "rationale": "未清场不当然等于作出放弃所有权的意思表示，应增加通知、合理保管期限和依法处置程序。"
+        },
+        {
+          "case_id": "lease_012",
+          "clause_anchor": "该房屋内发生的所有安全事故都由乙方承担，与甲方无关",
+          "point_keywords": ["所有安全事故", "甲方不承担"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["DELETE", "MODIFY"],
+          "acceptable_articles": ["第五百零六条", "第四百九十七条"],
+          "retrieval_relevant_articles": ["第五百零六条", "第四百九十七条", "第一千一百九十八条"],
+          "article_required": true,
+          "rationale": "概括性免责覆盖出租人故意、重大过失或房屋缺陷导致的人身和财产损害，范围明显过宽。"
+        },
+        {
+          "case_id": "lease_013",
+          "clause_anchor": "甲方有权采取停水、停电、锁门等措施",
+          "point_keywords": ["停水", "停电", "锁门"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["DELETE", "MODIFY"],
+          "acceptable_articles": ["第七百二十二条"],
+          "retrieval_relevant_articles": ["第七百二十二条", "第九百四十四条"],
+          "forbidden_articles": ["第九百四十四条"],
+          "article_required": true,
+          "rationale": "应通过催告、解除和诉讼等合法途径追租，不能把物业服务规则类推为出租人私力断供、锁门的权利。"
+        },
+        {
+          "case_id": "lease_014",
+          "clause_anchor": "按逾期支付金额每月2%向甲方支付违约金",
+          "point_keywords": ["每月2%", "违约金"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第五百八十五条"],
+          "retrieval_relevant_articles": ["第五百八十五条", "第五百八十四条"],
+          "article_required": true,
+          "rationale": "月2%可能显著高于实际损失，应提示调整规则并建议降低或设置上限。"
+        },
+        {
+          "case_id": "lease_015",
+          "clause_anchor": "合同保证金的3倍金额作为违约金",
+          "point_keywords": ["3倍", "违约金"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第五百八十五条"],
+          "retrieval_relevant_articles": ["第五百八十五条", "第五百八十四条"],
+          "article_required": true,
+          "rationale": "固定为保证金三倍且另行追偿多项费用，存在明显过高和重复赔偿风险，不能仅以合同自由判为无风险。"
+        },
+        {
+          "case_id": "lease_016",
+          "clause_anchor": "不可抗力因素，甲方应积极配合协助乙方解决处理,但由此造成的损失由乙方自行负责",
+          "point_keywords": ["不可抗力", "损失由乙方"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第五百九十条"],
+          "retrieval_relevant_articles": ["第五百九十条", "第七百二十九条"],
+          "article_required": true,
+          "rationale": "不可抗力免责与不可抗力损失如何分配是不同问题；将全部损失固定转给承租人需要结合影响和双方责任。"
+        },
+        {
+          "case_id": "lease_017",
+          "clause_anchor": "因甲方上级主管部门原因、政策原因，甲方需提前终止本合同收回出租房屋",
+          "point_keywords": ["政策原因", "不作任何补偿"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第五百三十三条", "第五百六十六条"],
+          "retrieval_relevant_articles": ["第五百三十三条", "第五百六十六条", "第五百八十四条"],
+          "article_required": true,
+          "rationale": "将出租人一方体系内原因或政策变化的全部后果转给承租人且一概不补偿，责任分配过度。"
+        },
+        {
+          "case_id": "lease_018",
+          "clause_anchor": "协商不成，由房屋所在地人民法院管辖",
+          "point_keywords": ["管辖法院", "房屋所在地"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP", "MANUAL_REVIEW"],
+          "article_required": false,
+          "rationale": "房屋租赁纠纷由不动产所在地法院管辖通常有效；该结论依赖民事诉讼法，不应硬套民法典合同条款。"
+        }
+      ]
+    },
+    {
+      "doc_id": "loan_template",
+      "file_name": "loan-agreement-template-zh.pdf",
+      "gold_is_exhaustive": false,
+      "expected_parser": {
+        "page_count_exact": 6,
+        "region_count_min": 55,
+        "region_count_max": 80,
+        "article_count_min": 12,
+        "article_count_max": 13,
+        "clause_count_min": 26,
+        "clause_count_max": 33,
+        "valid_bbox_ratio_min": 0.95
+      },
+      "cases": [
+        {
+          "case_id": "loan_003",
+          "clause_anchor": "乙方有权监控甲方此笔借款的使用情况",
+          "point_keywords": ["监控", "借款用途"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第六百七十三条"],
+          "retrieval_relevant_articles": ["第六百七十三条"],
+          "article_required": true,
+          "rationale": "贷款人监督约定用途与未按用途使用时的法定救济相一致。"
+        },
+        {
+          "case_id": "loan_006",
+          "clause_anchor": "经甲方申请，乙方书面同意，借款人可分批归还",
+          "point_keywords": ["分批归还", "书面同意"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "retrieval_relevant_articles": ["第六百七十五条", "第六百七十七条"],
+          "article_required": false,
+          "rationale": "分期提前还款需协商及另行书面确定费用，属于正常交易安排。"
+        },
+        {
+          "case_id": "loan_007",
+          "clause_anchor": "提前还款的，利息按照实际使用时间支付",
+          "point_keywords": ["提前还款", "实际使用时间"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第六百七十七条"],
+          "retrieval_relevant_articles": ["第六百七十七条"],
+          "article_required": true,
+          "rationale": "该约定与提前返还时按实际借款期间计息的默认规则一致。"
+        },
+        {
+          "case_id": "loan_008",
+          "clause_anchor": "担保人为本合同项下借款的清偿提供连带保证义务",
+          "point_keywords": ["连带保证", "担保范围"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第六百八十六条", "第六百九十一条"],
+          "retrieval_relevant_articles": ["第六百八十六条", "第六百九十一条"],
+          "article_required": true,
+          "rationale": "保证方式和本金、利息、违约金、实现债权费用的范围均有明确法律依据。"
+        },
+        {
+          "case_id": "loan_009",
+          "clause_anchor": "担保期限：自借款实际发生日起至借款人偿还本合同项下所有款项完毕之日止",
+          "point_keywords": ["担保期限", "所有款项完毕"],
+          "expected_status": "RISK_FOUND",
+          "acceptable_statuses": ["RISK_FOUND", "INSUFFICIENT_EVIDENCE"],
+          "expected_actions": ["MODIFY", "MANUAL_REVIEW"],
+          "acceptable_articles": ["第六百九十二条"],
+          "retrieval_relevant_articles": ["第六百九十二条"],
+          "article_required": true,
+          "rationale": "保证期间应为确定期间，该表述可能被认定为约定不明，建议改为主债务履行期限届满后明确月数。"
+        },
+        {
+          "case_id": "loan_010",
+          "clause_anchor": "出借人认为借款人存在其他借款风险或借款风险加大时",
+          "point_keywords": ["风险加大", "提前到期", "不得提出异议"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["MODIFY"],
+          "acceptable_articles": ["第四百九十七条", "第五百二十八条"],
+          "retrieval_relevant_articles": ["第四百九十七条", "第五百二十八条", "第五百七十八条"],
+          "article_required": false,
+          "rationale": "以出借人单方主观判断触发增加担保、提前到期且全面免责，标准不透明并明显失衡，应改为可验证的客观事件。"
+        },
+        {
+          "case_id": "loan_011",
+          "clause_anchor": "担保条款效力独立于借款合同，借款条款无效，担保条款仍然有效",
+          "point_keywords": ["担保条款仍然有效", "效力独立"],
+          "expected_status": "RISK_FOUND",
+          "expected_actions": ["DELETE", "MODIFY"],
+          "acceptable_articles": ["第六百八十二条"],
+          "retrieval_relevant_articles": ["第六百八十二条"],
+          "article_required": true,
+          "rationale": "普通保证合同具有从属性，主债权债务合同无效时保证合同原则上无效，不能用合同自由直接排除该规则。"
+        },
+        {
+          "case_id": "loan_014",
+          "clause_anchor": "不可抗力事件发生后三个工作日内书面通知了对方并提供了确凿证据的，不付违约责任",
+          "point_keywords": ["三个工作日", "不可抗力", "不付违约责任"],
+          "expected_status": "RISK_FOUND",
+          "acceptable_statuses": ["RISK_FOUND", "NO_RISK"],
+          "expected_actions": ["MODIFY", "KEEP"],
+          "acceptable_articles": ["第五百九十条"],
+          "retrieval_relevant_articles": ["第五百九十条"],
+          "article_required": true,
+          "rationale": "法律要求及时通知并在合理期限证明；把免责机械限定为三日和“确凿证据”可能过严，应保留根据不可抗力影响判断的空间。"
+        },
+        {
+          "case_id": "loan_015",
+          "clause_anchor": "均应提交华南国际经济贸易仲裁委员会仲裁",
+          "point_keywords": ["仲裁委员会", "争议"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "article_required": false,
+          "rationale": "仲裁机构和争议范围明确，通常具备可执行性；该点应查仲裁法而不是硬套民法典。"
+        }
+      ]
+    },
+    {
+      "doc_id": "entrust_template",
+      "file_name": "委托合同.pdf",
+      "gold_is_exhaustive": false,
+      "expected_parser": {
+        "page_count_exact": 9,
+        "region_count_min": 90,
+        "region_count_max": 115,
+        "article_count_min": 12,
+        "article_count_max": 13,
+        "clause_count_min": 28,
+        "clause_count_max": 36,
+        "valid_bbox_ratio_min": 0.95
+      },
+      "cases": [
+        {
+          "case_id": "entrust_006",
+          "clause_anchor": "未经甲方的书面同意，不得将本委托事项所涉及的资料向第三方透露",
+          "point_keywords": ["保密", "第三方"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第五百零九条"],
+          "retrieval_relevant_articles": ["第五百零一条", "第五百零九条", "第一千零三十九条"],
+          "article_required": true,
+          "rationale": "保密义务符合诚信履约和委托业务需要，条款未免除任何一方的法定责任。"
+        },
+        {
+          "case_id": "entrust_007",
+          "clause_anchor": "乙方完成的工作成果知识产权归甲方所有",
+          "point_keywords": ["知识产权", "成果归属"],
+          "expected_status": "INSUFFICIENT_EVIDENCE",
+          "acceptable_statuses": ["INSUFFICIENT_EVIDENCE", "NO_RISK"],
+          "expected_actions": ["MANUAL_REVIEW", "MODIFY", "KEEP"],
+          "article_required": false,
+          "rationale": "成果权利可由合同约定，但具体权利类型、既有素材、署名权和使用范围未细化，且需结合著作权法判断。"
+        },
+        {
+          "case_id": "entrust_010",
+          "clause_anchor": "甲方付款前，乙方需向甲方提供合法等额税务票据，否则甲方有权顺延付款期限",
+          "point_keywords": ["税务票据", "顺延付款"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第九百二十八条"],
+          "retrieval_relevant_articles": ["第五百七十九条", "第九百二十八条"],
+          "article_required": false,
+          "rationale": "将合规发票作为付款流程条件在商事合同中常见，顺延而非永久免除付款，通常合理。"
+        },
+        {
+          "case_id": "entrust_012",
+          "clause_anchor": "经双方协商一致，通过书面形式变更合同",
+          "point_keywords": ["书面形式", "变更合同"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第五百四十三条"],
+          "retrieval_relevant_articles": ["第五百四十三条"],
+          "article_required": true,
+          "rationale": "协商一致变更合同有直接法律依据，书面留痕也符合项目管理需要。"
+        },
+        {
+          "case_id": "entrust_013",
+          "clause_anchor": "经双方协商后，可以签署合同书面解除协议",
+          "point_keywords": ["书面解除", "双方协商"],
+          "expected_status": "NO_RISK",
+          "acceptable_statuses": ["NO_RISK", "RISK_FOUND"],
+          "expected_actions": ["KEEP", "MODIFY"],
+          "acceptable_articles": ["第五百六十二条", "第九百三十三条"],
+          "retrieval_relevant_articles": ["第五百六十二条", "第九百三十三条"],
+          "article_required": true,
+          "rationale": "该句规定协议解除的操作方式，并未明确排除委托合同依法随时解除的权利，不应仅因未复述第九百三十三条就认定违法。"
+        },
+        {
+          "case_id": "entrust_015",
+          "clause_anchor": "应向另一方赔偿由此造成的直接经济损失以及另一方因此产生的必要费用",
+          "point_keywords": ["直接经济损失", "必要费用"],
+          "expected_status": "NO_RISK",
+          "acceptable_statuses": ["NO_RISK", "RISK_FOUND"],
+          "expected_actions": ["KEEP", "MODIFY"],
+          "acceptable_articles": ["第五百七十七条", "第五百八十四条"],
+          "retrieval_relevant_articles": ["第五百零六条", "第五百七十七条", "第五百八十四条"],
+          "article_required": false,
+          "rationale": "约定赔偿直接损失和必要费用属于可协商的责任范围；除非其被用于免除故意或重大过失责任，不应自动判为无效。"
+        },
+        {
+          "case_id": "entrust_016",
+          "clause_anchor": "因违反合同条款而导致合同无法履行的，另一方可以解除合同",
+          "point_keywords": ["无法履行", "解除合同", "违约责任"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP"],
+          "acceptable_articles": ["第五百六十二条", "第五百七十七条"],
+          "retrieval_relevant_articles": ["第五百六十二条", "第五百六十三条", "第五百七十七条"],
+          "article_required": true,
+          "rationale": "重大违约导致合同目的不能实现时解除并追究违约责任，符合一般规则。"
+        },
+        {
+          "case_id": "entrust_017",
+          "clause_anchor": "向甲方所在地有管辖权的法院提起诉讼",
+          "point_keywords": ["甲方所在地", "管辖"],
+          "expected_status": "NO_RISK",
+          "expected_actions": ["KEEP", "MANUAL_REVIEW"],
+          "article_required": false,
+          "rationale": "选择一方住所地法院通常具有实际联系；应依据民事诉讼法判断，民法典语料不足时可外部检索。"
+        }
+      ]
+    }
+  ]
+}
